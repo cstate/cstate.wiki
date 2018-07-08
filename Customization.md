@@ -1,6 +1,6 @@
 cState can be customized in a number of different ways.
 
-*This documentation has last been updated for `v2-dev1`.*
+*This documentation has last been updated for `v2-dev2`.*
 
 ## Basic
 
@@ -28,32 +28,252 @@ In your website `config.yml` file, change the `languageCode` string.
 languageCode: en-US
 ```
 
-## For developers
+### Changing site description
 
-### Custom CSS
+You can choose to use a different description for the footer and `meta` tags that search engines and social media crawlers use.
 
-If you want to add any custom styling, you may link to one file with all your modifications with one advanced setting in the configuration file. This has *intentionally* been left uncommented, as it is not an advanced feature for developers.
-
-*Please note that, due to this styling being in a seperate file, on a spotty connection, custom CSS may not load. This is unlikely to happen, but should be noted.*
-
-In your website `config.yml` file, uncomment the `customCSS` string and set it to point to your custom CSS.
+In your website `config.yml` file, change the `description` string.
 
 ```yml
-# Custom JavaScript file
-customJS: /custom.js
+# This is the description that is shown
+# in the footer and meta tags.
+#
+# Default: We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.
+description: We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.
 ```
 
-### Custom JS
+### Tabs
 
-If you want to add any custom scripting, you may link to one file with all your modifications with one advanced setting in the configuration file. This has *intentionally* been left uncommented, as it is not an advanced feature for developers.
+You can add extra tabs below the main homepage summary or enable/disable the uptime statistics tab.
 
-In your website `config.yml` file, uncomment the `customJS` string and set it to point to your custom script.
+#### Show uptime stats
+
+In your website `config.yml` file, change the `showUptime` boolean (use `true` or `false`).
 
 ```yml
-# Custom JavaScript file
-customJS: /custom.js
+# Uptime statistics tab
+#
+# Shows link to /stats
+# (uptime stats)
+#
+# Default: true
+# BOOLEAN; `true`, `false`
+showUptime: true
 ```
+
+#### Add custom links
+
+You can also define custom tabs, for example, to external sites, monitoring services, as shown in the example below.
+
+```yml
+# Tabs on homepage
+customTabs:
+ -
+   name: Name
+    link: https://example.com
+```
+
+### Google Analytics
+
+By default, cState does not use Google Analytics. If you choose to use it, you may change the placeholder code below to your own and thereby enable the tracking service. If you set the value back to the placeholder default, the code will once again be removed.
+
+In your website `config.yml` file, change the `googleAnalytics` string.
+
+```yml
+# Google Analytics tracking code
+#
+# By default, cState does not use
+# Google Analytics. If you choose
+# to use it, you may change the
+# placeholder code below to your
+# own and thereby enable the
+# tracking service.
+#
+# To disable the analytics, change
+# the value to the default:
+#
+# Default: UA-00000000-1
+googleAnalytics: UA-00000000-1
+```
+
+## Design
+
+### Changing header
+
+The default header can be changed in a number of different ways. If you wish, you may replace the header entirely by using the custom HTML feature. however, that feature is only meant to be used by developers, looking for extra control.
+
+#### Height / size
+
+The header can be large or small in height. A large header has a large, centered logo and a small header has a smaller, left-aligned logo.
+
+In your website `config.yml` file, change the `useLargeHeaderDesign` boolean (use `true` or `false`).
+
+```yml
+# What header design should we use?
+# Default: true
+# BOOLEAN; `true`, `false`
+useLargeHeaderDesign: false
+```
+
+#### Title / logo
+
+The header can have a logo. You may enable or disable this feature, leaving only the title of the status page present on the header.
+
+In your website `config.yml` file, change the `useLogo` boolean (use `true` or `false`).
+
+```yml
+# Should we show a logo or the title
+# of the status page?
+#
+# Default: false
+# BOOLEAN; `true`, `false`
+useLogo: false
+```
+
+You can also define where the logo is located. By default, it is at the root of your website (`/logo.png`).
+
+All static files, like media, should be housed within the `static` folder (of your site, not the cState theme). More information is available on the “File storage” section of these docs.
+
+*We recommend using png for best quality images. You may also use bmp, jpg, or gif files for the best possible browser compatability.*
+
+```yml
+# Where is the logo located, if one is
+# present at all?
+#
+# Recommended: png is best used for
+# images like logos.
+#
+# Recommended: png, bmp, jpg, or gif
+# for best browser support!
+logo: /logo.png
+```
+
+#### Color
+
+Colors used throughout cState can be changed from your website config `config.yml`. This array only accepts HEX values without the `#` sign. Here is where these colors are used:
+
++ `brand` color shows up on the header & on buttons
++ `ok` signifies operational status
++ `warning` signifies disrupted status
++ `down` signifies major downtime
++ `notice` signifies something that should be accounted for (like maintenance)
+
+By default these colors are picked for best contrast and readability.
+
+```yml
+# Colors throughout cState
+#
+# Defaults:
+#
+# brand: #181818
+# ok: 228B22
+# warning: DC143C
+# down: FF8C00
+# notice: 708090
+brand: 181818
+ok: 228B22
+disrupted: FF8C00
+down: DC143C
+notice: 708090
+```
+
+In addition, you may choose whether the brand color should stay unchanged once there are disruptions or outages.
+
+```yml
+# If the status page shows that
+# there are disruptions or outages
+# happening, should it keep the
+# brand header color or drop it
+# and use the status indication
+# colors that were just defined?
+#
+# Default: true
+# BOOLEAN; `true`, `false`
+alwaysKeepBrandColor: true
+```
+
+In your website `config.yml` file, change the `alwaysKeepBrandColor` boolean (use `true` or `false`).
+
+## Developer
+
+### File storage
+
+All static files, like media, should be housed within the `static` folder (of your site, not the cState theme).
+
+cState is distributed like this:
+
+```
+archetypes/
+exampleSite/
+images/
+layouts/
+static/
+```
+
+*You should never modify any of the cState core.* Instead, you should have a folder structure similar to this:
+
+```
+content/
+themes/
+    cstate/
+       …
+layouts/
+static/
+```
+
+This way, you can keep cState separate from your own content and your own site modifications.
+
+To read more about how Hugo handles folder structure, [visit their docs](https://gohugo.io/getting-started/directory-structure/).
 
 ### Custom HTML
 
-Custom HTML support is coming soon.
+After its introduction in version 2.0, custom HTML support has been very fleshed out, allowing the addition of any kind of code in many places, without altering the cState core.
+
+#### Where custom HTML can be added
+
+***
+
+##### `<head>`
+
+You can add meta tags, custom styling, and any other type of HTML that should be loaded as soon as possible and hidden from the user.
+
+> This file should be housed inside your website directory: `partials/custom/meta.html`.
+
+```html
+    …
+    </style>
+    {{ partial “custom/meta” . }}
+  </head>
+```
+
+##### Above or below `<div class="header">`
+
+You can custom scripting & styling and any other type of HTML that should be shown below or above the default header.
+
+> These files should be housed inside your website directory:
+> + `partials/custom/above-header.html`
+> + `partials/custom/below-header.html`
+
+##### Above or below `<div class="footer">`
+
+You can custom scripting & styling and any other type of HTML that should be shown / loaded last.
+
+> These files should be housed inside your website directory:
+> + `partials/custom/above-footer.html`
+> + `partials/custom/below-footer.html`
+
+##### Bottom of `<div class="summary">`
+
+You can add custom metrics and any other type of HTML that should be shown below the components.
+
+> This file should be housed inside your website directory: `partials/custom/summary.html`.
+
+***
+
+#### Replacing other partials
+
+> This is a potentially destructive action. Do not attempt to do this unless you are a developer.
+
+Every file in the cState core under `layouts` can be overwritten from your own website’s `layouts` folder. This can be useful, for example, when you want to replace the header or footer.
+
+It is recommended that you use the built-in options or [request a feature](https://github.com/mistermantas/cstate/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) instead, however.
