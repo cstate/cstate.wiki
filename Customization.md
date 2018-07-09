@@ -185,7 +185,7 @@ All static files, like media, should be housed within the `static` folder (of yo
 logo: /logo.png
 ```
 
-#### Color
+### Color
 
 Colors used throughout cState can be changed from your website config `config.yml`. This array only accepts HEX values without the `#` sign. Here is where these colors are used:
 
