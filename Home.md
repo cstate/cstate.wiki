@@ -17,7 +17,7 @@
 
 **[Design](https://github.com/mistermantas/cstate/wiki/Customization#design)**
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
-   * [Height / sizehttps://github.com/mistermantas/cstate/wiki/Customization#height–size)
+   * [Height / size]https://github.com/mistermantas/cstate/wiki/Customization#height–size)
    * [Title / logo](https://github.com/mistermantas/cstate/wiki/Customization#title–logo)
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
 
