@@ -96,6 +96,43 @@ In your website `config.yml` file, change the `googleAnalytics` string.
 googleAnalytics: UA-00000000-1
 ```
 
+## Systems
+
+A very core part of cState is the components you have on your status page. They are defined much like custom tabs and can be changed from your site’s `config.yml` file.
+
+Each component has 3 possible values, all are caps sensitive:
+
+```yml
+  -
+    name: Media Proxy
+    description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
+    partial: custom/metrics
+```
+
+`name`. This is the name of the component. *(required)*  
+`description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
+`partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
+
+Here is what the final result should look like:
+
+```yml
+# These are your systems. Change them to
+# change the amount of components.
+#
+# For help, see the wiki:
+# https://github.com/mistermantas/cstate/wiki/Customization
+systems:
+  -
+    name: Gateway
+  -
+    name: API
+    description: The guts of the application.
+  -
+    name: Media Proxy
+    description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
+    partial: custom/metrics
+```
+
 ## Design
 
 ### Changing header
