@@ -1,7 +1,5 @@
 > Use the [README](https://github.com/cstate/cstate/blob/master/README.md) to get some basic information about cState.
 
-***
-
 ### Customization
 
 **[Basic](https://github.com/mistermantas/cstate/wiki/Customization#basic)**
