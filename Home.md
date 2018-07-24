@@ -1,9 +1,10 @@
 > Use the [README](https://github.com/cstate/cstate/blob/master/README.md) to get some basic information about cState.
 
-## Customization
+### Customization
 
 **[Basic](https://github.com/mistermantas/cstate/wiki/Customization#basic)**
 * [Changing site name](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-name)
+* [Changing site URL](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-url)
 * [Changing site language](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-language)
 * [Changing site description](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-description)
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
@@ -24,7 +25,7 @@
 * [File storage](https://github.com/mistermantas/cstate/wiki/Customization#file-storage)
 * [Custom HTML](https://github.com/mistermantas/cstate/wiki/Customization#custom-html)
 
-## Usage
+### Usage
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
 
