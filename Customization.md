@@ -1,6 +1,6 @@
 cState can be customized in a number of different ways.
 
-*This documentation has last been updated for `v2-dev2`.*
+*This documentation has last been updated for `v2-rc1`.*
 
 ## Basic
 
@@ -18,14 +18,20 @@ title: Discord Status
 
 ### Changing site language
 
-At this point in time, only English is supported. However, you may change language that is used in the `html[lang]` attribute that bots use to see what language your page uses.
+At this point in time, only English is supported. There are plans to support custom strings in the next major version of cState. However, you may still change language that is used in the `html[lang]` attribute that bots use to see what language your page uses.
+
+ISO 639-1 defines abbreviations. For references, see: [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [w3schools](https://www.w3schools.com/tags/ref_language_codes.asp).
 
 In your website `config.yml` file, change the `languageCode` string.
 
 ```yml
-# What language is this page in?
+# What language is this site using?
 # Only alters the html[lang] attribute
-languageCode: en-US
+#
+# ISO 639-1 defines abbreviations.
+# See:  https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+# Also: https://www.w3schools.com/tags/ref_language_codes.asp
+languageCode: en
 ```
 
 ### Changing site description
@@ -44,33 +50,14 @@ description: We continuously monitor the status of our services and if there are
 
 ### Tabs
 
-You can add extra tabs below the main homepage summary or enable/disable the uptime statistics tab.
-
-#### Show uptime stats
-
-In your website `config.yml` file, change the `showUptime` boolean (use `true` or `false`).
-
-```yml
-# Uptime statistics tab
-#
-# Shows link to /stats
-# (uptime stats)
-#
-# Default: true
-# BOOLEAN; `true`, `false`
-showUptime: true
-```
-
-#### Add custom links
-
-You can also define custom tabs, for example, to external sites, monitoring services, as shown in the example below.
+You can add extra tabs below the main homepage summary, for example, to external sites, monitoring services, as shown in the example below.
 
 ```yml
 # Tabs on homepage
 customTabs:
  -
-   name: Name
-    link: https://example.com
+   name: Monitoring
+    link: https://example.com/monitoring.php
 ```
 
 ### Google Analytics
@@ -94,6 +81,27 @@ In your website `config.yml` file, change the `googleAnalytics` string.
 #
 # Default: UA-00000000-1
 googleAnalytics: UA-00000000-1
+```
+
+### Auto-refresh
+
+Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does nothing but refresh the page; it does not send alerts! However, it may still be useful and cause users to refresh less.
+
+The refresh rate is hard-locked at about 5 minutes (270 seconds). Typically, after 5 minutes of inactivity, some browsers may put the tab to sleep.
+
+In your website `config.yml` file, change the `autoRefresh` boolean (use `true` or `false`).
+
+```
+# Auto refresh the page
+# every ~5 min
+#
+# This does nothing but
+# refresh the page; it
+# does not send alerts!
+#
+# Default: true
+# BOOLEAN; `true`, `false`
+autoRefresh: true
 ```
 
 ## Systems
@@ -216,6 +224,8 @@ notice: 708090
 
 In addition, you may choose whether the brand color should stay unchanged once there are disruptions or outages.
 
+In your website `config.yml` file, change the `alwaysKeepBrandColor` boolean (use `true` or `false`).
+
 ```yml
 # If the status page shows that
 # there are disruptions or outages
@@ -229,7 +239,19 @@ In addition, you may choose whether the brand color should stay unchanged once t
 alwaysKeepBrandColor: true
 ```
 
-In your website `config.yml` file, change the `alwaysKeepBrandColor` boolean (use `true` or `false`).
+### Incidents per page
+
+On the homepage / incidents page, how many posts should be shown at once until your users see pagination (the “previous” and “next” links). Obscenely high amounts of incidents on the homepage may lead to decreased performance, however, Hugo has shown great performance dealing with thousands of posts, so this will mostly impact the user experience more than anything.
+
+In your website `config.yml` file, change the `incidentPostsPerPage` numeric value (it must be an integer like `1`, `5`, or `20`).
+
+```yml
+# Incident posts shown
+# in one page
+#
+# NUMERIC; Default: `10`
+incidentPostsPerPage: 10
+```
 
 ## Developer
 
