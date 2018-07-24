@@ -34,6 +34,25 @@ In your website `config.yml` file, change the `languageCode` string.
 languageCode: en
 ```
 
+### Changing site URL
+
+The URL of your site defined in the configuration file will be used internally by Hugo and for links within cState, especially for incidents.
+
+While Hugo, as of writing, doesn’t officiallyu support `/`, it doesn’t seem to break anything either. This is used as a default and in testing environments. Nevertheless, following the advice of Hugo’s developers, a proper `baseURL` is usually necessary.
+
+In your website `config.yml` file, change the `baseURL` string.
+
+```yml
+# What is the hostname or path to the root?
+# Where is the site hosted?
+#
+# Slash enables relative links.
+#
+# Default: /
+# Example: https://status.example.com/
+baseURL: /
+```
+
 ### Changing site description
 
 You can choose to use a different description for the footer and `meta` tags that search engines and social media crawlers use.
