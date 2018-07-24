@@ -1,6 +1,6 @@
 cState is a powerful status page software. Here is how you can use it.
 
-*This documentation has last been updated for `v2-dev2`.*
+*This documentation has last been updated for `v2-rc1`.*
 
 ## Install & upgrade
 
@@ -23,6 +23,8 @@ config.yml
 ```
 
 The cState core is housed under the `cstate/` directory and synced with this repository.
+
+cState is tested with Hugo 0.41 as the minimum version. It may not function in earlier releases.
 
 ## Creating incidents (method 1)
 
