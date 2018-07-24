@@ -1,4 +1,4 @@
-> This wiki is still a work in progress. Use the README to get some basic information about cState.
+> Use the [README](https://github.com/cstate/cstate/blob/master/README.md) to get some basic information about cState.
 
 ***
 
@@ -9,9 +9,8 @@
 * [Changing site language](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-language)
 * [Changing site description](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-description)
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
-   * [Show uptime stats](https://github.com/mistermantas/cstate/wiki/Customization#show-uptime-stats)
-   * [Add custom links](https://github.com/mistermantas/cstate/wiki/Customization#add-custom-links)
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
+* [Auto-refresh](https://github.com/mistermantas/cstate/wiki/Customization#auto-refresh)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
@@ -20,6 +19,7 @@
    * [Height / size](https://github.com/mistermantas/cstate/wiki/Customization#height–size)
    * [Title / logo](https://github.com/mistermantas/cstate/wiki/Customization#title–logo)
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
+* [Incidents per page](https://github.com/mistermantas/cstate/wiki/Customization#incidents-per-page)
 
 **[Developer](https://github.com/mistermantas/cstate/wiki/Customization#developer)**
 
