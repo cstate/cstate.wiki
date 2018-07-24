@@ -4,6 +4,7 @@
 
 **[Basic](https://github.com/mistermantas/cstate/wiki/Customization#basic)**
 * [Changing site name](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-name)
+* [Changing site URL](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-url)
 * [Changing site language](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-language)
 * [Changing site description](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-description)
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
