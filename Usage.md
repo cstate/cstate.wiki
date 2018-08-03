@@ -1,6 +1,6 @@
 cState is a powerful status page software. Here is how you can use it.
 
-*This documentation has last been updated for `v2-rc1`.*
+*This documentation has last been updated for `v2-rc3`.*
 
 ## Install & upgrade
 
@@ -75,7 +75,26 @@ Setting up prose.io with your cState repo takes almost no effort, as it's seamle
 
 ### Netlify CMS
 
-TBD
+#### Day to day usage
+
+You can create new issues by clicking the "New" button and resolve or change the status of other issues by clicking on them from the list view.
+
+#### Setting it up
+
+1. Deploy cState on Netlify as per the production instructions on the README.
+2. Enable **Identity**.
+3. Make sure **Invite only** is checked in Identity's settings. (Unless you need more than 5 people on the free plan, see note 1.)
+4. Enable **Git Gateway** and generate an access token for your cState repo. (You might want to enable SSO login, like with GitHub or Google, see note 2.)
+5. Go back to the main Identity screen and click **Invite users**. Send yourself an email.
+6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. Add `admin` before the `#` like so: `https://status.example.com/admin#invite_token=AKdyV8eXVInNXaWQ5mq1v6`.
+7. Now — setup your account! This is it — the next time you go to `/admin`, you'll be able to log in and create / manage issues.
+
+And, yup — this process should be simplified in later versions of cState.
+
+##### Notes
+
+1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious dcownside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
+2. It's also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
 
 ## Setting up monitoring
 
