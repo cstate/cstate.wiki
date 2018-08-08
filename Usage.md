@@ -1,6 +1,6 @@
 cState is a powerful status page software. Here is how you can use it.
 
-*This documentation has last been updated for `v2-rc3`.*
+*This documentation has last been updated for `v2-rc4`.*
 
 ## Install & upgrade
 
@@ -34,14 +34,14 @@ So, if you want to add a new issue, you will create a file such as `major-us-eas
 
 ```md
 —
-Title: Major outage in East US
-Date: 2017-02-30 14:30:00
-Resolved: true
-ResolvedWhen: 2017-02-30 16:00:00
-Severity: down
-Affected:
+title: Major outage in East US
+date: 2017-02-30 14:30:00
+resolved: true
+resolvedWhen: 2017-02-30 16:00:00
+severity: down
+affected:
   - API
-Section: post
+section: post
 —
 
 *Monitoring* - After hitting the ole reboot button Example Chat App is now recovering. We’re going to continue to monitor as everyone reconnects. {{< track "2018-04-13 16:50:00" >}}
@@ -51,13 +51,13 @@ Section: post
 
 Time to break that down.
 
-`Title`: This is the one of the most important parts of an incident. *(required)*  
-`Date`: An ISO-8601 formatted date. Does not include time zone. This is when you first discovered the issue. *(required)*  
-`Resolved`: Whether issue should affect overall status. Either `true` or `false`. *(boolean, required)*  
-`ResolvedWhen`: An ISO-8601 formatted date. Does not include time zone. This is when downtime stopped. You may set the time that downtime ended without completely resolving the issue (thus leaving time for monitoring).  
-`Severity`: If an issue is not resolved, it will have an applied severity. There are 3 levels of severity: `notice`, `disrupted`, and `down`. If there are multiple issues, the status page will take the appearance of the more drastic issue (such as `disrupted` instead of `notice`). *(required)*  
-`Affected`. Add the items that were present in the config file which should alter the status of each individual system (component). *(array, required)*  
-`Section`. This must be `issue`, so that Hugo treats it as one. *(required)*  
+`title`: This is the one of the most important parts of an incident. *(required)*  
+`date`: An ISO-8601 formatted date. Does not include time zone. This is when you first discovered the issue. *(required)*  
+`resolved`: Whether issue should affect overall status. Either `true` or `false`. *(boolean, required)*  
+`resolvedWhen`: An ISO-8601 formatted date. Does not include time zone. This is when downtime stopped. You may set the time that downtime ended without completely resolving the issue (thus leaving time for monitoring).  
+`severity`: If an issue is not resolved, it will have an applied severity. There are 3 levels of severity: `notice`, `disrupted`, and `down`. If there are multiple issues, the status page will take the appearance of the more drastic issue (such as `disrupted` instead of `notice`). *(required)*  
+`affected`. Add the items that were present in the config file which should alter the status of each individual system (component). *(array, required)*  
+`section`. This must be `issue`, so that Hugo treats it as one. *(required)*  
 
 You may have also noticed that all this data is encapsulated within the bounds of three dashes `---`. Underneath that is some space for Markdown-formatted text. This is where you can detail the issue at hand and update your users on the status of the issue.
 
