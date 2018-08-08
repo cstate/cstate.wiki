@@ -1,6 +1,4 @@
-cState can be customized in a number of different ways.
-
-*This documentation has last been updated for `v2-rc1`.*
+cState can be customized in a number of different ways. Most of the major customization happens in the `config.yml` file (this is the default for Hugo websites).
 
 ## Basic
 
