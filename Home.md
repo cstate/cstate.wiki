@@ -32,3 +32,8 @@
 **[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
+
+### Translations
+
+**[Available translations](https://github.com/cstate/cstate/wiki/Translations#available-translations)**
+**[Add your own](https://github.com/cstate/cstate/wiki/Translations#add-your-translations)**
