@@ -85,6 +85,28 @@ In your website `config.yml` file, change the `description` string.
 description: We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.
 ```
 
+### Changing date formats _(v3.0)_
+
+You can choose to use a different date format for issues and other parts of cState.
+
+*Please follow Golang/Hugo standards for this date format:* [docs](https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference).
+
+In your website `config.yml` file, change the `dateFormat` and `shortDateFormat` values accordingly.
+
+```yml
+# What date format to use?
+#
+# Hugo formatting docs:
+# https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
+#
+# Technical: GOLANG/HUGO .Date.Format & dateFormat
+#
+# dateFormat Default: “January 02, 2006 at 3:04 PM”
+# shortDateFormat Default: “15:04 — Jan 2"
+dateFormat: January 2, 2006 at 3:04 PM
+shortDateFormat: 15:04 — Jan 2
+```
+
 ### Tabs
 
 You can add extra tabs below the main homepage summary, for example, to external sites, monitoring services, as shown in the example below.
