@@ -33,7 +33,7 @@ Incidents are simply Markdown files (like `test-issue.md`) that are under `conte
 So, if you want to add a new issue, you will create a file such as `major-us-east-outage.md` then set it up with the right data, like this:
 
 ```md
-—
+---
 title: Major outage in East US
 date: 2017-02-30 14:30:00
 resolved: true
@@ -42,7 +42,7 @@ severity: down
 affected:
   - API
 section: post
-—
+---
 
 *Monitoring* - After hitting the ole reboot button Example Chat App is now recovering. We’re going to continue to monitor as everyone reconnects. {{< track "2018-04-13 16:50:00" >}}
 
