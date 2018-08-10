@@ -89,8 +89,6 @@ You can create new issues by clicking the "New" button and resolve or change the
 6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. Add `admin` before the `#` like so: `https://status.example.com/admin#invite_token=AKdyV8eXVInNXaWQ5mq1v6`.
 7. Now — setup your account! This is it — the next time you go to `/admin`, you'll be able to log in and create / manage issues.
 
-And, yup — this process should be simplified in later versions of cState.
-
 ##### Notes
 
 1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious dcownside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
