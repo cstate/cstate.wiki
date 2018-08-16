@@ -1,7 +1,5 @@
 cState is a powerful status page software. Here is how you can use it.
 
-*This documentation has last been updated for `v2-rc4`.*
-
 ## Install & upgrade
 
 The [README](https://github.com/mistermantas/cstate/blob/master/README.md) has information on how to set up and upgrade your instance of cState.
@@ -25,6 +23,12 @@ config.yml
 The cState core is housed under the `cstate/` directory and synced with this repository.
 
 cState is tested with Hugo 0.41 as the minimum version. It may not function in earlier releases.
+
+## Migration guides
+
+The current stable version is v2 — there are no precautions to take when switching to a later 2.0 release (like 2.1).
+
+Other versions, like v3, are in development and do not currently have a upgrade path. A clean install is encouraged.
 
 ## Creating incidents (method 1)
 
