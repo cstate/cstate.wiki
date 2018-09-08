@@ -170,8 +170,7 @@ A very core part of cState is the components you have on your status page. They 
 Each component has 3 possible values, all are caps sensitive:
 
 ```yml
-  -
-    name: Media Proxy
+  - name: Media Proxy
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     partial: custom/metrics
 ```
@@ -189,13 +188,10 @@ Here is what the final result should look like:
 # For help, see the wiki:
 # https://github.com/mistermantas/cstate/wiki/Customization
 systems:
-  -
-    name: Gateway
-  -
-    name: API
+  - name: Gateway
+  - name: API
     description: The guts of the application.
-  -
-    name: Media Proxy
+  - name: Media Proxy
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     partial: custom/metrics
 ```
