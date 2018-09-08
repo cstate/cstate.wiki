@@ -114,9 +114,8 @@ You can add extra tabs below the main homepage summary, for example, to external
 ```yml
 # Tabs on homepage
 customTabs:
- -
-   name: Monitoring
-    link: https://example.com/monitoring.php
+ - name: Monitoring
+   link: https://example.com/monitoring.php
 ```
 
 ### Google Analytics
