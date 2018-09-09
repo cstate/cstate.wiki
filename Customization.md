@@ -16,8 +16,6 @@ title: Discord Status
 
 ### Changing site language
 
-#### v2.0
-
 You may change language that is used in the `html[lang]` attribute that bots use to see what language your page uses.
 
 ISO 639-1 defines abbreviations. For references, see: [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [w3schools](https://www.w3schools.com/tags/ref_language_codes.asp).
@@ -28,24 +26,6 @@ In your website `config.yml` file, change the `languageCode` string.
 # What language is this site using?
 # Only alters the html[lang] attribute
 #
-# ISO 639-1 defines abbreviations.
-# See:  https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
-# Also: https://www.w3schools.com/tags/ref_language_codes.asp
-languageCode: en
-```
-
-#### v3.0
-
-You may change language that is used in the `html[lang]` attribute as well as the one used for strings and translations.
-
-ISO 639-1 defines these abbreviations. For references, see: [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [w3schools](https://www.w3schools.com/tags/ref_language_codes.asp).
-
-In your website `config.yml` file, change the `languageCode` string.
-
-```yml
-# What language should the site use?
-#
-# Default: `en`
 # ISO 639-1 defines abbreviations.
 # See:  https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
 # Also: https://www.w3schools.com/tags/ref_language_codes.asp
