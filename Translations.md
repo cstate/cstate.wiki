@@ -1,4 +1,4 @@
-Starting with v3.0, cState supports internalization.
+> ⁉ Starting with v3.0, cState supports internalization.
 
 ## Available translations
 
