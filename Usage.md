@@ -26,9 +26,29 @@ cState is tested with Hugo 0.41 as the minimum version. It may not function in e
 
 ## Migration guides
 
-The current stable version is v2 — there are no precautions to take when switching to a later 2.0 release (like 2.1).
+### v2 to v3
 
-Other versions, like v3, are in development and do not currently have a upgrade path. A clean install is encouraged.
+> ⚠ **The minimum Hugo version is now `0.48`.** A new version of Go brings variable overwrites, which may be used in parts of cState in the future.
+
+1. Update cState like normal.
+2. Change your `config.yml` file accordingly:
+
+Add `defaultContentLanguage` & `preserveTaxonomyNames` to the very bottom of the config file as well as a `taxonomies` object:
+
+```yml
+defaultContentLanguage: en
+
+preserveTaxonomyNames: true
+
+taxonomies:
+  affected: affected
+```
+
+## Altering configuration file
+
+The `config.yml` is just a text document like any other and it [follows the standard YAML rules](https://codebeautify.org/yaml-validator).
+
+If you do not like spoopy files, use Netlify CMS. See [how to enable it here](https://github.com/cstate/cstate/wiki/Usage#netlify-cms).
 
 ## Creating incidents (method 1)
 
@@ -69,29 +89,24 @@ Apart from obvious Markdown formating (like `*italic*, **bold**), you can also e
 
 ## Creating incidents (method 2)
 
-All that may seem daunting, as it requires you to push the changed Git repository to GitHub, GitLab, or whatever else you are using. God forbid it's not BitBucket.
+All that may seem daunting, as it requires you to push the changed Git repository to GitHub, GitLab, or whatever else you are using.
 
 With tools like prose.io & Netlify CMS, creating issues can be less of a pain.
 
 ### prose.io
 
-Setting up prose.io with your cState repo takes almost no effort, as it's seamlessly intergrated with your Git experience. Just make sure that you define the right metadata.
+Setting up prose.io with your cState repo takes no effort, as it's seamlessly integrated with your Git experience. Just make sure that you define the right metadata.
 
 ### Netlify CMS
-
-#### Day to day usage
-
-You can create new issues by clicking the "New" button and resolve or change the status of other issues by clicking on them from the list view.
-
-#### Setting it up
 
 1. Deploy cState on Netlify as per the production instructions on the README.
 2. Enable **Identity**.
 3. Make sure **Invite only** is checked in Identity's settings. (Unless you need more than 5 people on the free plan, see note 1.)
 4. Enable **Git Gateway** and generate an access token for your cState repo. (You might want to enable SSO login, like with GitHub or Google, see note 2.)
 5. Go back to the main Identity screen and click **Invite users**. Send yourself an email.
-6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. Add `admin` before the `#` like so: `https://status.example.com/admin#invite_token=AKdyV8eXVInNXaWQ5mq1v6`.
-7. Now — setup your account! This is it — the next time you go to `/admin`, you'll be able to log in and create / manage issues.
+6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. Now — setup your account!
+
+**This is it** — the next time you go to `/admin`, you'll be able to create / manage issues.
 
 ##### Notes
 
