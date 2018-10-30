@@ -7,6 +7,7 @@
 * [Changing site URL](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-url)
 * [Changing site language](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-language)
 * [Changing site description](https://github.com/mistermantas/cstate/wiki/Customization#changing-site-description)
+* [Changing date formats **(v3.0)**](https://github.com/cstate/cstate/wiki/Customization#changing-date-formats-v30)
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
 * [Auto-refresh](https://github.com/mistermantas/cstate/wiki/Customization#auto-refresh)
@@ -28,6 +29,10 @@
 ### Usage
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
+
+* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
+
+**[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
 
 **[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
