@@ -1,12 +1,14 @@
 cState can be customized in a number of different ways. Most of the major customization happens in the `config.yml` file (this is the default for Hugo websites).
 
+> 🤔 If not specifically said otherwise, the strings and options in the `config.yml` file **must** be nested under `params`. Take a look at [cstate/example](https://github.com/cstate/example).
+
 ## Basic
 
 ### Changing site name
 
 The title of your site will show up in `meta` tags, the browser’s title bar, and at the bottom of the footer. It is recommended to add “Status” at the end of your site’s title, so that search engines know this isn’t your main site.
 
-In your website `config.yml` file, change the `title` string.
+In your website `config.yml` file, change the `title` string. It should **NOT** be nested under `params`.
 
 ```yml
 # What is your status page called?
@@ -20,7 +22,7 @@ You may change language that is used in the `html[lang]` attribute that bots use
 
 ISO 639-1 defines abbreviations. For references, see: [Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [w3schools](https://www.w3schools.com/tags/ref_language_codes.asp).
 
-In your website `config.yml` file, change the `languageCode` string.
+In your website `config.yml` file, change the `languageCode` string. It should **NOT** be nested under `params`.
 
 ```yml
 # What language is this site using?
@@ -38,7 +40,7 @@ The URL of your site defined in the configuration file will be used internally b
 
 While Hugo, as of writing, doesn’t officiallyu support `/`, it doesn’t seem to break anything either. This is used as a default and in testing environments. Nevertheless, following the advice of Hugo’s developers, a proper `baseURL` is usually necessary.
 
-In your website `config.yml` file, change the `baseURL` string.
+In your website `config.yml` file, change the `baseURL` string. It should **NOT** be nested under `params`.
 
 ```yml
 # What is the hostname or path to the root?
