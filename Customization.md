@@ -38,7 +38,7 @@ languageCode: en
 
 The URL of your site defined in the configuration file will be used internally by Hugo and for links within cState, especially for incidents.
 
-While Hugo, as of writing, doesn’t officiallyu support `/`, it doesn’t seem to break anything either. This is used as a default and in testing environments. Nevertheless, following the advice of Hugo’s developers, a proper `baseURL` is usually necessary.
+cState & Hugo don’t support `/`. It will break RSS feeds and all permalinks. This is no longer used a default starting with version 3. A proper `baseURL` is necessary for production use.
 
 In your website `config.yml` file, change the `baseURL` string. It should **NOT** be nested under `params`.
 
