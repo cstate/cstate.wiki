@@ -46,8 +46,6 @@ In your website `config.yml` file, change the `baseURL` string. It should **NOT*
 # What is the hostname or path to the root?
 # Where is the site hosted?
 #
-# Slash enables relative links.
-#
 # Example: https://status.example.com/
 baseURL: https://cstate.mnts.lt
 ```
