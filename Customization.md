@@ -38,7 +38,7 @@ languageCode: en
 
 The URL of your site defined in the configuration file will be used internally by Hugo and for links within cState, especially for incidents.
 
-cState & Hugo don’t support `/`. It will break RSS feeds and all permalinks. This is no longer used a default starting with version 3. A proper `baseURL` is necessary for production use.
+> 💥 **cState & Hugo don’t support `/` in production use.** It will break RSS feeds and breaks permalinks since version 3. A proper `baseURL` is necessary for production use.
 
 In your website `config.yml` file, change the `baseURL` string. It should **NOT** be nested under `params`.
 
@@ -48,9 +48,8 @@ In your website `config.yml` file, change the `baseURL` string. It should **NOT*
 #
 # Slash enables relative links.
 #
-# Default: /
 # Example: https://status.example.com/
-baseURL: /
+baseURL: https://cstate.mnts.lt
 ```
 
 ### Changing site description
