@@ -26,12 +26,16 @@ cState is tested with Hugo 0.41 as the minimum version. It may not function in e
 
 ## Migration guides
 
+**How can I see what version of cState I have?**  
+Starting with v3, the version is displayed in console (if you have JavaScript on). For mobile users or those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag.
+
 ### v2 to v3
 
 > ⚠ **The minimum Hugo version is now `0.48`.** A new version of Go brings variable overwrites, which may be used in parts of cState in the future.
 
 1. Update cState like normal.
-2. Change your `config.yml` file accordingly:
+2. Make sure your `baseURL` is **NOT A SLASH IN A PRODUCTION**. Moving forward, if the `baseURL` is not properly defined, RSS and other functionality may not be supported, as well as cause unexpected behavior.
+3. Add some values to your `config.yml` file to enable new functionality and ensure compatability:
 
 Add `defaultContentLanguage` & `preserveTaxonomyNames` to the very bottom of the config file as well as a `taxonomies` object:
 
@@ -57,7 +61,7 @@ Incidents are simply Markdown files (like `test-issue.md`) that are under `conte
 So, if you want to add a new issue, you will create a file such as `major-us-east-outage.md` then set it up with the right data, like this:
 
 ```md
----
+—
 title: Major outage in East US
 date: 2017-02-30 14:30:00
 resolved: true
@@ -66,7 +70,7 @@ severity: down
 affected:
   - API
 section: post
----
+—
 
 *Monitoring* - After hitting the ole reboot button Example Chat App is now recovering. We’re going to continue to monitor as everyone reconnects. {{< track "2018-04-13 16:50:00" >}}
 
