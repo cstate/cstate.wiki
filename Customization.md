@@ -236,23 +236,25 @@ Colors used throughout cState can be changed from your website config `config.ym
 + `down` signifies major downtime
 + `notice` signifies something that should be accounted for (like maintenance)
 
-By default these colors are picked for best contrast and readability.
+> 🧐 Do note that all the colors should be put in quotes: `""`. Otherwise, they [may not be outputted properly](https://github.com/cstate/cstate/issues/53).
+
+By default these colors are picked for best contrast, readability, and accessibility.
 
 ```yml
 # Colors throughout cState
 #
 # Defaults:
 #
-# brand: #181818
-# ok: 228B22
-# warning: DC143C
-# down: FF8C00
-# notice: 708090
-brand: 181818
-ok: 228B22
-disrupted: FF8C00
-down: DC143C
-notice: 708090
+# brand: "080d11"
+# ok: "008000"
+# warning: "d33c0d"
+# down: "e60000"
+# notice: "3a5978"
+brand: "080d11"
+ok: "008000"
+disrupted: "d33c0d"
+down: "e60000"
+notice: "3a5978"
 ```
 
 In addition, you may choose whether the brand color should stay unchanged once there are disruptions or outages.
