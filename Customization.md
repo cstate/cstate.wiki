@@ -245,16 +245,16 @@ By default these colors are picked for best contrast, readability, and accessibi
 #
 # Defaults:
 #
-# brand: "080d11"
+# brand: "0a0c0f"
 # ok: "008000"
-# warning: "d33c0d"
+# warning: "cc4400"
 # down: "e60000"
-# notice: "3a5978"
-brand: "080d11"
+# notice: "24478f"
+brand: "0a0c0f"
 ok: "008000"
-disrupted: "d33c0d"
+disrupted: "cc4400"
 down: "e60000"
-notice: "3a5978"
+notice: "24478f"
 ```
 
 In addition, you may choose whether the brand color should stay unchanged once there are disruptions or outages.
