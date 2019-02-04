@@ -14,7 +14,7 @@ cState is easy to translate.
 2. Create a new file in `i18n` and name it after the ISO 639-1 abbreviation (see: [1](https://www.w3schools.com/tags/ref_language_codes.asp) or [2](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)). The file extension should be `.yaml`.
 3. Copy the contents of the `en.yml` file. The English file is the base.
 4. Now all you need to do is translate all the strings! You can leave strings empty (just enter a `#` in place of a translation) or leave a `#` with some notes. It’s just YAML.
-5. Go to `static/admin/index.html` and add your language to the `select` field.
+5. Go to `static/admin/config.yml` and add your language to the `select` field.
 6. Now you’re ready to make a pull request [here](https://github.com/cstate/cstate/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc).
 
 It’s recommended that you provide a way to verify the translations as well. *Make sure all strings are translated* or else cState will not show any strings.
