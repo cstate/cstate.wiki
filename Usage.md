@@ -56,7 +56,7 @@ If you do not like spoopy files, use Netlify CMS. See [how to enable it here](ht
 
 ## Adding or editing pages
 
-In the `content` folder, you can add a page like any other. It will not be related or connected to the issues. This is good for things like About pages. Here is what `content/example-page.md` looks like:
+In the `content/pages` folder, you can add a page like any other. It will not be related or connected to the issues. This is good for things like About pages. Here is what `content/pages/example-page.md` looks like:
 
 ```md
 —
