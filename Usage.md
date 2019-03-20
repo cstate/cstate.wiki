@@ -54,6 +54,10 @@ The `config.yml` is just a text document like any other and it [follows the stan
 
 If you do not like spoopy files, use Netlify CMS. See [how to enable it here](https://github.com/cstate/cstate/wiki/Usage#netlify-cms).
 
+## Adding or editing pages
+
+GGGGGGGGGG
+
 ## Creating incidents (method 1)
 
 Incidents are simply Markdown files (like `test-issue.md`) that are under `content/issues/`. They are formatted in such a way that cState can recognize the inputted data and generate your status page appropriately.
@@ -108,14 +112,16 @@ Setting up prose.io with your cState repo takes no effort, as it's seamlessly in
 3. Make sure **Invite only** is checked in Identity's settings. (Unless you need more than 5 people on the free plan, see note 1.)
 4. Enable **Git Gateway** and generate an access token for your cState repo. (You might want to enable SSO login, like with GitHub or Google, see note 2.)
 5. Go back to the main Identity screen and click **Invite users**. Send yourself an email.
-6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. Now — setup your account!
+6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. **While later versions automatically redirect you with this link, if you have JavaScript turned off, or are using an older version, or the link just doesn't work, add `/admin/` so that it looks like this: `https://status.example.com/admin/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`** Now — setup your account!
 
-**This is it** — the next time you go to `/admin`, you'll be able to create / manage issues.
+**This is it** — the next time you go to `/admin`, you’ll be able to create / manage issues.
+
+> 💡 As discussed in issue [#62](https://github.com/cstate/cstate/issues/62), email templates cannot be overriden by default. However, if in the Netlify Identity UI, you set the email templates to point to `netlify/confirmation.html`, `netlify/recovery.html`, `netlify/change.html`, and `netlify/invite.html`, all new users will receive the correct link every time, with JavaScript enabled or disabled. But Netlify CMS only works with JavaScript, so. Just a footnote.
 
 ##### Notes
 
 1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious dcownside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
-2. It's also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
+2. It’s also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
 
 ## Setting up monitoring
 
