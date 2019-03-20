@@ -34,6 +34,8 @@
 
 **[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
 
+**[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
+
 **[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
