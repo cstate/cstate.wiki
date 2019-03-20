@@ -56,7 +56,23 @@ If you do not like spoopy files, use Netlify CMS. See [how to enable it here](ht
 
 ## Adding or editing pages
 
-GGGGGGGGGG
+In the `content` folder, you can add a page like any other. It will not be related or connected to the issues. This is good for things like About pages. Here is what `content/example-page.md` looks like:
+
+```md
+—
+title: Example Page
+description: This is an example page that demonstrates the capabilities of a Markdown page in cState.
+—
+
+Title here!
+===========
+
+This is an example page that demonstrates the capabilities of a Markdown page in cState.
+
+You can use HTML if the file extension is `.html`, but this example one is `.md`.
+```
+
+Netlify CMS has a tab for creating and editing Pages.
 
 ## Creating incidents (method 1)
 
