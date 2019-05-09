@@ -13,6 +13,7 @@
 * [Auto-refresh](https://github.com/mistermantas/cstate/wiki/Customization#auto-refresh)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
+**[Categories](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
 
 **[Design](https://github.com/mistermantas/cstate/wiki/Customization#design)**
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
