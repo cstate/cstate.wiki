@@ -145,7 +145,7 @@ autoRefresh: true
 
 A very core part of cState is the components you have on your status page. They are defined much like custom tabs and can be changed from your site’s `config.yml` file.
 
-Each component has 3 possible values, all are caps sensitive:
+Each component has 3 possible values (or 4, starting with version 4), all are caps and space sensitive:
 
 ```yml
   - name: Media Proxy
@@ -154,10 +154,31 @@ Each component has 3 possible values, all are caps sensitive:
 ```
 
 `name`. This is the name of the component. *(required)*  
+`category`. This is what category the component belongs to. You only need to define the name. Again, caps and space sensitive. More information about categories down below. *(required, starting with version 4)*  
 `description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
 `partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
 
-Here is what the final result should look like:
+Here is what the final result should look like on pages on or after v4:
+
+```yml
+# These are your systems. Change them to
+# change the amount of components.
+#
+# For help, see the wiki:
+# https://github.com/mistermantas/cstate/wiki/Customization
+systems:
+  - name: Gateway
+    category: Uncategorized
+  - name: API
+    description: The guts of the application.
+    category: Uncategorized
+  - name: Media Proxy
+    description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
+    partial: custom/metrics
+    category: Uncategorized
+```
+
+Here is what the final result should look like on pages prior to v4:
 
 ```yml
 # These are your systems. Change them to
@@ -173,6 +194,26 @@ systems:
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     partial: custom/metrics
 ```
+
+## Categories *(v4.0)*
+
+Categories must be defined starting with version 4. Categories are defined much like the systems on your status page itself and can be changed from your site’s `config.yml` file.
+
+Each category has 4 possible values, the name is caps and space sensitive:
+
+```yml
+  - name: Backup Network
+    description: The backup network for the European market.
+    closed: false
+    untitled: false
+```
+
+`name`. This is the name of the category. *(required)*  
+`description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
+`closed`. That would collapse the category upon first load and the user can expand by clicking on the category. This feature requires JavaScript, if the browser does not have it enabled, then the category will be shown nonetheless. Default is `false`. *(boolean)*
+`untitled`. This would complerely hide the name of the category. This is useful, if you do not want to use categories because you need to set an ‘Uncategorized’ category. Or it can be used alongside other categories. Default is `false`. *(boolean)*
+
+Categories are shown in the order that you define in this config file.
 
 ## Design
 
@@ -245,16 +286,16 @@ By default these colors are picked for best contrast, readability, and accessibi
 #
 # Defaults:
 #
-# brand: "0a0c0f"
-# ok: "008000"
-# warning: "cc4400"
-# down: "e60000"
-# notice: "24478f"
-brand: "0a0c0f"
-ok: "008000"
-disrupted: "cc4400"
-down: "e60000"
-notice: "24478f"
+# brand: “0a0c0f”
+# ok: “008000"
+# warning: “cc4400"
+# down: “e60000"
+# notice: “24478f”
+brand: “0a0c0f”
+ok: “008000"
+disrupted: “cc4400"
+down: “e60000"
+notice: “24478f”
 ```
 
 In addition, you may choose whether the brand color should stay unchanged once there are disruptions or outages.
