@@ -14,7 +14,7 @@
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
-**[Categories *(v4.0)*](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
+**[Categories **(v4.0)**](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
 
 **[Design](https://github.com/mistermantas/cstate/wiki/Customization#design)**
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
@@ -22,7 +22,7 @@
    * [Title / logo](https://github.com/mistermantas/cstate/wiki/Customization#title–logo)
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
 * [Incidents per page](https://github.com/mistermantas/cstate/wiki/Customization#incidents-per-page)
-* [Categories *(v4.0)*](https://github.com/cstate/cstate/wiki/Customization#incident-history-yearly-view-v40)
+* [Incident history yearly view *(v4.0)*](https://github.com/cstate/cstate/wiki/Customization#incident-history-yearly-view-v40)
 
 **[Developer](https://github.com/mistermantas/cstate/wiki/Customization#developer)**
 
