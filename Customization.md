@@ -329,7 +329,7 @@ In your website `config.yml` file, change the `incidentPostsPerPage` numeric val
 incidentPostsPerPage: 10
 ```
 
-### Incident history yearly view **(v4.0)**
+### Incident history yearly view *(v4.0)*
 
 In your website `config.yml` file, change the `enableYearlyIncidentHistory` boolean (use `true` or `false`).
 
