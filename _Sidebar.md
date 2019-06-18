@@ -14,7 +14,7 @@
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
-**[Categories *(v4.0)*](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
+**[Categories **(v4.0)**](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
 
 **[Design](https://github.com/mistermantas/cstate/wiki/Customization#design)**
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
