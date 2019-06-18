@@ -329,6 +329,21 @@ In your website `config.yml` file, change the `incidentPostsPerPage` numeric val
 incidentPostsPerPage: 10
 ```
 
+### Incident history yearly view **(v4.0)**
+
+In your website `config.yml` file, change the `enableYearlyIncidentHistory` boolean (use `true` or `false`).
+
+```yaml
+  # Should incident history be separated
+  # yearly, in an archive view?
+  #
+  # Note: This WILL disable pagination.
+  #
+  # Default: true
+  # BOOLEAN; `true`, `false`
+  enableYearlyIncidentHistory: false
+```
+
 ## Developer
 
 ### File storage
