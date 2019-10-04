@@ -106,10 +106,11 @@ Time to break that down.
 `severity`: If an issue is not resolved, it will have an applied severity. There are 3 levels of severity: `notice`, `disrupted`, and `down`. If there are multiple issues, the status page will take the appearance of the more drastic issue (such as `disrupted` instead of `notice`). *(required)*  
 `affected`. Add the items that were present in the config file which should alter the status of each individual system (component). *(array, required)*  
 `section`. This must be `issue`, so that Hugo treats it as one. *(required)*  
+`informational`. Makes issue look more like a blog post and removes any references to downtime length. *(boolean, v4 onwards)*  
 
 You may have also noticed that all this data is encapsulated within the bounds of three dashes `---`. Underneath that is some space for Markdown-formatted text. This is where you can detail the issue at hand and update your users on the status of the issue.
 
-Apart from obvious Markdown formating (like `*italic*, **bold**), you can also embed dates using this shortcode: `{{< track "2018-04-13 15:54:00" >}}`. That is an ISO 8601 date. Keep in mind that you must define seconds.
+Apart from obvious Markdown formatting (like `*italic*, **bold**), you can also embed dates using this shortcode: `{{< track "2018-04-13 15:54:00" >}}`. That is an ISO 8601 date. Keep in mind that you must define seconds.
 
 ## Creating incidents (method 2)
 
