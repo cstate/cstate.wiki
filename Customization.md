@@ -154,7 +154,7 @@ Each component has 3 possible values (or 4, starting with version 4), all are ca
 ```
 
 `name`. This is the name of the component. *(required)*  
-`category`. This is what category the component belongs to. You only need to define the name. Again, caps and space sensitive. More information about categories down below. *(required, starting with version 4)*  
+`category`. This is what category the component belongs to. You only need to define the name. Again, caps and space sensitive. More information about categories down below. **This is required, starting with version 4.** You can simply add “Uncategorized”, if you so wish.  
 `description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
 `partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
 
