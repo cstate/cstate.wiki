@@ -86,27 +86,6 @@ dateFormat: January 2, 2006 at 3:04 PM
 shortDateFormat: 15:04 — Jan 2
 ```
 
-### Enable sorting / archives by year or month _(v4.0)_
-
-![Screenshot](https://user-images.githubusercontent.com/11616378/66257961-2e5ed680-e7a8-11e9-90af-c06239c44db5.png)
-
-We can check what month or year an issue falls under and sort the issue list so you see what month or year issues fall on more clearly than before.
-
-You can disable sorting by putting in the value `none`.
-
-In your website `config.yml` file, change the `incidentHistoryFormat` value accordingly.
-
-```yml
-  # Should incident history be separated
-  # like in an archive view?
-  #
-  # Note: This WILL disable pagination.
-  #
-  # Default: `yearly`
-  # STRING; `monthly`, `yearly`, `none`
-  incidentHistoryFormat: "yearly"
-```
-
 ### Tabs
 
 You can add extra tabs below the main homepage summary, for example, to external sites, monitoring services, as shown in the example below.
@@ -348,6 +327,27 @@ In your website `config.yml` file, change the `incidentPostsPerPage` numeric val
 #
 # NUMERIC; Default: `10`
 incidentPostsPerPage: 10
+```
+
+### Enable sorting / archives by year or month _(v4.0)_
+
+![Screenshot](https://user-images.githubusercontent.com/11616378/66257961-2e5ed680-e7a8-11e9-90af-c06239c44db5.png)
+
+We can check what month or year an issue falls under and sort the issue list so you see what month or year issues fall on more clearly than before.
+
+You can disable sorting by putting in the value `none`.
+
+In your website `config.yml` file, change the `incidentHistoryFormat` value accordingly.
+
+```yml
+  # Should incident history be separated
+  # like in an archive view?
+  #
+  # Note: This WILL disable pagination.
+  #
+  # Default: `yearly`
+  # STRING; `monthly`, `yearly`, `none`
+  incidentHistoryFormat: "yearly"
 ```
 
 ## Developer
