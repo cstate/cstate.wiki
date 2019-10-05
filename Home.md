@@ -22,7 +22,7 @@
    * [Title / logo](https://github.com/mistermantas/cstate/wiki/Customization#title–logo)
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
 * [Incidents per page](https://github.com/mistermantas/cstate/wiki/Customization#incidents-per-page)
-* [Incident history yearly view *(v4.0)*](https://github.com/cstate/cstate/wiki/Customization#incident-history-yearly-view-v40)
+* [Enable sorting / archives by year or month **(v4.0)**](https://github.com/cstate/cstate/wiki/Customization#enable-sorting–archives-by-year-or-month-v40)
 
 **[Developer](https://github.com/mistermantas/cstate/wiki/Customization#developer)**
 
