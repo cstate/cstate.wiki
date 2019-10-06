@@ -10,7 +10,8 @@ For this tutorial, it assumed that you have set up your site like this:
 content/
   issues/
     test-issue.md
-  stats.html
+  pages/
+    example-page.md
 layouts/
 static/
   logo.png
