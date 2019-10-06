@@ -29,6 +29,8 @@ cState is tested with Hugo 0.41 as the minimum version. It may not function in e
 **How can I see what version of cState I have?**  
 Starting with v3, the version is displayed in console (if you have JavaScript on). For mobile users or those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag.
 
+In addition, with v4 you can also see the version from the [API index](https://github.com/cstate/cstate/wiki/API).
+
 ### v2 to v3
 
 > ⚠ **The minimum Hugo version is now `0.48`.** A new version of Go brings variable overwrites, which may be used in parts of cState in the future.
@@ -47,6 +49,36 @@ preserveTaxonomyNames: true
 taxonomies:
   affected: affected
 ```
+
+### v3 to v4
+
+> These instructions are not finished. Proceed with caution.
+
+> 🚸 We always recommend **making a backup.** You are probably using GitHub, which is in its own a sort of backup system, but for your sanity a backup might help, especially if you are a beginner.
+
+1. Update cState like normal.
+2. **UPDATE YOUR `CONFIG.YML` ACCORDINGLY.**
+
+* Every system/component must have a category now. [Read more](https://github.com/cstate/cstate/wiki/Customization#categories-v40)
+
+* To enable the API (it doesn't hurt to enable it), add:
+
+```yml
+outputs:
+  page:
+    - html
+    - json
+  section:
+    - html
+    - json
+    - rss
+  home:
+    - html
+    - json
+    - rss
+```
+
+3. That should be about it. Try serving your status page locally.
 
 ## Altering configuration file
 
