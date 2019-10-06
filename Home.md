@@ -43,6 +43,8 @@
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
 
+**[API **(v4.0)**](https://github.com/cstate/cstate/wiki/API)**
+
 ### Translations
 
 **[Available translations](https://github.com/cstate/cstate/wiki/Translations#available-translations)**
