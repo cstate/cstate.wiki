@@ -14,7 +14,7 @@
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
-**[Categories **(v4.0)**](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
+**[Categories *(v4.0)*](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
 
 **[Design](https://github.com/mistermantas/cstate/wiki/Customization#design)**
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
@@ -43,7 +43,7 @@
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
 
-**[API **(v4.0)**](https://github.com/cstate/cstate/wiki/API)**
+**[API *(v4.0)*](https://github.com/cstate/cstate/wiki/API)**
 
 ### Translations
 
