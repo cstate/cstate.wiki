@@ -17,6 +17,8 @@ cState is easy to translate.
 5. Go to `static/admin/config.yml` and add your language to the `select` field.
 6. Now you’re ready to make a pull request [here](https://github.com/cstate/cstate/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc).
 
+**Never merge to master. Merge to dev.**
+
 It’s recommended that you provide a way to verify the translations as well.
 
 ❤
