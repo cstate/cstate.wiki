@@ -269,7 +269,14 @@ logo: /logo.png
 
 ### Color
 
-Colors used throughout cState can be changed from your website config `config.yml`. This array only accepts HEX values without the `#` sign. Here is where these colors are used:
+Colors used throughout cState can be changed from your website config `config.yml`.
+
+* For versions 4 and up
+  * You can use any color: `rgb(), rgba(), hsl(), HEX`. We recommend using HEX codes. They are also the default and well-supported. You must add the `#` mark. This behavior was changed to [prevent bugs with Netlify CMS and parsing](https://github.com/cstate/cstate/issues/83).
+* For version 3 and below
+  * This array of colors only accepts HEX values without the `#` sign.
+
+Here is where these colors are used:
 
 + `brand` color shows up on the header & on buttons
 + `ok` signifies operational status
@@ -280,6 +287,30 @@ Colors used throughout cState can be changed from your website config `config.ym
 > 🧐 Do note that all the colors should be put in quotes: `""`. Otherwise, they [may not be outputted properly](https://github.com/cstate/cstate/issues/53).
 
 By default these colors are picked for best contrast, readability, and accessibility.
+
+v4 and up:
+
+```
+  # Colors throughout cState
+  #
+  # We recommend using HEX
+  # (with the # symbol).
+  #
+  # Defaults:
+  #
+  # brand: "#0a0c0f"
+  # ok: "#008000"
+  # disrupted: "#cc4400"
+  # down: "#e60000"
+  # notice: "#24478f"
+  brand: "#0a0c0f"
+  ok: "#008000"
+  disrupted: "#cc4400"
+  down: "#e60000"
+  notice: "#24478f"
+```
+
+Before v4:
 
 ```yml
 # Colors throughout cState
