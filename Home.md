@@ -23,6 +23,7 @@
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
 * [Incidents per page](https://github.com/mistermantas/cstate/wiki/Customization#incidents-per-page)
 * [Enable sorting / archives by year or month **(v4.0)**](https://github.com/cstate/cstate/wiki/Customization#enable-sorting–archives-by-year-or-month-v40)
+* [Dark mode **(v4.0)**](https://github.com/cstate/cstate/wiki/Customization#dark-mode-v40)
 
 **[Developer](https://github.com/mistermantas/cstate/wiki/Customization#developer)**
 
