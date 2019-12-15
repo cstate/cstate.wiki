@@ -350,6 +350,39 @@ In your website `config.yml` file, change the `incidentHistoryFormat` value acco
   incidentHistoryFormat: "yearly"
 ```
 
+### Dark mode *(v4.0)*
+
+![image](https://user-images.githubusercontent.com/11616378/70861236-cceb7e80-1f33-11ea-9400-508ce6c11eda.png)
+
+If your OS and browser support dark / night mode, specifically `prefers-color-scheme`, cState will automatically enable a dark UI. At the time of release, this has been tested on and works for:
+
+* Windows 10 — Chrome
+* iOS 13 — Safari
+* Android 9 (Samsung Galaxy S10) — Android (with certain flags)
+
+By default the `.Params.disableDarkMode` boolean is set it to `false`.
+
+In your website `config.yml` file, change the `disableDarkMode` boolean (use `true` or `false`).
+
+```yml
+  # Disable dark mode
+  #
+  # If your OS and browser support the
+  # `prefers-color-scheme` media query,
+  # cState will automatically switch to
+  # a darker user interface.
+  #
+  # cState uses its built-in colors for
+  # most of the interface to ensure
+  # a good user experience.
+  #
+  # Default: false
+  # BOOLEAN; `true`, `false`
+  disableDarkMode: false
+```
+
+Dark mode uses built-in hard coded colors to ensure contrast and legibility. They can be changed with custom CSS.
+
 ## Developer
 
 ### File storage
