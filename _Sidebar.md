@@ -35,6 +35,7 @@
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
 
 * [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
+* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
 
 **[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
 
