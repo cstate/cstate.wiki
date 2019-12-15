@@ -28,7 +28,8 @@ cState is tested with Hugo 0.41 as the minimum version. It may not function in e
 ## Migration guides
 
 **How can I see what version of cState I have?**  
-Starting with v3, the version is displayed in console (if you have JavaScript on). For mobile users or those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag.
+
+Starting with v3, the version is displayed in the web developer tools, specifically the console (if you have JavaScript on). You can see that by pressing F12, or Ctrl+Shift+I, or right clicking and clicking Inspect Element. For mobile users or those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag. Ctrl+F "generator" or "cState" and you should find the version there.
 
 In addition, with v4 you can also see the version from the [API index](https://github.com/cstate/cstate/wiki/API).
 
@@ -53,16 +54,48 @@ taxonomies:
 
 ### v3 to v4
 
-> These instructions are not finished. Proceed with caution.
-
 > 🚸 We always recommend **making a backup.** You are probably using GitHub, which is in its own a sort of backup system, but for your sanity a backup might help, especially if you are a beginner.
 
-1. Update cState like normal.
-2. **UPDATE YOUR `CONFIG.YML` ACCORDINGLY.**
+1. Update cState [like normal](https://github.com/cstate/cstate#updating-). Basically, the `themes/cstate` directory where the cState submodule is, should be up to date.
+2. **UPDATE YOUR `config.yml` ACCORDINGLY OR CSTATE WILL NOT WORK AS EXPECTED.**
 
-* Every system/component must have a category now. [Read more](https://github.com/cstate/cstate/wiki/Customization#categories-v40)
+* Colors in your `config.yml` should now have the `#` mark. [Read more](https://github.com/cstate/cstate/wiki/Customization#color)
 
-* To enable the API (it doesn't hurt to enable it), add:
+Example:
+
+```yaml
+params:
+  brand: "#0a0c0f"
+  ok: "#008000"
+  disrupted: "#cc4400"
+  down: "#e60000"
+  notice: "#24478f"
+```
+
+* Every system/component must have a category now, regardless whether or not you want them.
+  * [Click here, if you want to use categories.](https://github.com/cstate/cstate/wiki/Customization#categories-v40)
+  * If you do not need them, for each system/component add `category: Uncategorized`, and add this bit of code to your `config.yml` file:
+
+```yaml
+params:
+  categories:     
+    - name: Uncategorized
+      untitled: true
+```
+
+The end result looks like this:
+
+```yaml
+params:
+  categories:
+    - name: Uncategorized
+      untitled: true
+  systems:
+    - name: Website
+      category: Uncategorized
+```
+
+* To enable the [API](https://github.com/cstate/cstate/wiki/API), add:
 
 ```yml
 outputs:
@@ -79,7 +112,11 @@ outputs:
     - rss
 ```
 
-3. That should be about it. Try serving your status page locally.
+Remember: cState is static, so the API is read-only. Nobody can push unwanted changes to your status page.
+
+3. Consider whether you want to enable or disable any of the new features, such as: dark mode, archival type incident history views, informational posts.
+4. Try serving your page locally with `hugo serve`.
+5. If everything works, push the changes to your Git server (probably GitHub): `git add -A; git commit -m "Update cState"; git push origin master; exit`.
 
 ## Altering configuration file
 
