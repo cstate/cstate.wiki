@@ -364,7 +364,9 @@ incidentPostsPerPage: 10
 
 ![Screenshot](https://user-images.githubusercontent.com/11616378/66257961-2e5ed680-e7a8-11e9-90af-c06239c44db5.png)
 
-We can check what month or year an issue falls under and sort the issue list so you see what month or year issues fall on more clearly than before.
+We can check what month or year an issue falls under and sort the issue list so you see what month or year issues fall on more clearly than before. The sections can be linked to like this: https://cstate.mnts.lt/#2019
+
+**Enabling this option disables pagination.**
 
 You can disable sorting by putting in the value `none`.
 
