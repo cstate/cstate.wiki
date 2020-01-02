@@ -20,6 +20,7 @@
 * [Changing header](https://github.com/mistermantas/cstate/wiki/Customization#changing-header)
    * [Height / size](https://github.com/mistermantas/cstate/wiki/Customization#height–size)
    * [Title / logo](https://github.com/mistermantas/cstate/wiki/Customization#title–logo)
+   * [Site title text color **(v4.0.1)**](https://github.com/cstate/cstate/wiki/Customization#site-title-text-color-v401)
 * [Color](https://github.com/mistermantas/cstate/wiki/Customization#color)
 * [Incidents per page](https://github.com/mistermantas/cstate/wiki/Customization#incidents-per-page)
 * [Enable sorting / archives by year or month **(v4.0)**](https://github.com/cstate/cstate/wiki/Customization#enable-sorting--archives-by-year-or-month-v40)
