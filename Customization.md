@@ -267,6 +267,26 @@ All static files, like media, should be housed within the `static` folder (of yo
 logo: /logo.png
 ```
 
+#### Site title text color *(v4.0.1)*
+
+In your website `config.yml` file, change the `.Params.headerTextColor` string.
+
+```yml
+  # Introduced in v4.0.1 for consistent
+  # site title text color.
+  #
+  # If you do not use the logo, what color
+  # should the site text color be?
+  #
+  # Removing this option will not force
+  # any site text color. This is likely
+  # unwanted behavior.
+  #
+  # Default: `white`
+  # STRING; `white`, `black`, or nothing
+  headerTextColor: white
+```
+
 ### Color
 
 Colors used throughout cState can be changed from your website config `config.yml`.
