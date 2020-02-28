@@ -148,7 +148,9 @@ A very core part of cState is the components you have on your status page. They 
 Each component has 3 possible values (or 4, starting with version 4), all are caps and space sensitive:
 
 ```yml
-  - name: Media Proxy
+  - name: Backup Media Proxy
+    displayName: Media Proxy
+    category: Backup Systems
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     partial: custom/metrics
 ```
@@ -157,6 +159,7 @@ Each component has 3 possible values (or 4, starting with version 4), all are ca
 `category`. This is what category the component belongs to. You only need to define the name. Again, caps and space sensitive. More information about categories down below. **This is required, starting with version 4.** You can simply add “Uncategorized”, if you so wish.  
 `description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
 `partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
+`displayName`. Added in v4.1, if you have components with similar names under multiple categories, you may wish to display _API_ for two separate categories instead of _API A_ and _API B_. This is purely cosmetic — it changes the name of the system on the home page. [Learn more](https://github.com/cstate/cstate/issues/98)
 
 Here is what the final result should look like on pages on or after v4:
 
