@@ -1,6 +1,6 @@
-In a new experimental version of cState, badges are available at `baseURL.example.com/index.svg`.
+In v4.1, a cState badge is available at `baseURL.example.com/index.svg`.
 
-Inspired by shields.io, suggested by @cbergmann.
+Inspired by shields.io, suggested by [cbergmann](https://github.com/cstate/cstate/issues/91).
 
 Add the following to your `config.yml`:
 
@@ -26,3 +26,5 @@ outputs:
     - rss
     - svg
 ```
+
+(Key bit is the `svg`.)
