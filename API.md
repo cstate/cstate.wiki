@@ -9,6 +9,24 @@
 * This is an experimental feature, but it should work without many glitches.
 * Please report bugs, if you catch them!
 
+The code for activating badges and the API (if you are on v4 but started from an earlier version):
+
+```yml
+outputs:
+  page:
+    - html
+    - json
+  section:
+    - html
+    - json
+    - rss
+  home:
+    - html
+    - json
+    - rss
+    - svg
+```
+
 ## Getting basic information and summaries
 
 The homepage URL + `/index.json`
