@@ -120,6 +120,29 @@ In your website `config.yml` file, change the `googleAnalytics` string.
 googleAnalytics: UA-00000000-1
 ```
 
+### Disable complex calculations *(v4.1)*
+
+This is part of a feature set that encourages accountability and open data analysis:
+
+- Systems ("/affected/") page. The first 5 issues that have a positive `.Params.resolved` attribute (meaning, the issue is not in the process of being fixed) will only be factored into the calculation.
+
+In your website `config.yml` file, change the `disableComplexCalculations` boolean (use `true` or `false`).
+
+
+```
+  # Disable complex server-side
+  # calculations that may impact
+  # your build performance
+  #
+  # Disables math calculations
+  # for average downtime on
+  # systems ("/affected/") pages
+  #
+  # Default: false
+  # BOOLEAN; `true`, `false`
+  disableComplexCalculations: false
+```
+
 ### Auto-refresh
 
 Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does nothing but refresh the page; it does not send alerts! However, it may still be useful and cause users to refresh less.
@@ -127,6 +150,8 @@ Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does 
 The refresh rate is hard-locked at about 5 minutes (270 seconds). Typically, after 5 minutes of inactivity, some browsers may put the tab to sleep.
 
 In your website `config.yml` file, change the `autoRefresh` boolean (use `true` or `false`).
+
+**Auto refresh was removed in version 4.0.0 due to it not working most of the time as intended.**
 
 ```
 # Auto refresh the page
