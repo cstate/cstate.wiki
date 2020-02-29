@@ -17,8 +17,10 @@ Change your API code to this:
 outputs:
   page:
     - html
+    - json
   section:
     - html
+    - json
     - rss
   home:
     - html
