@@ -56,4 +56,4 @@
 
 ### Experimental
 
-**[Badges](https://github.com/cstate/cstate/wiki/Badges)**
+**[Badges *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
