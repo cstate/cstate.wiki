@@ -10,7 +10,7 @@
 * [Changing date formats **(v3.0)**](https://github.com/cstate/cstate/wiki/Customization#changing-date-formats-v30)
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
-* [Disable complex calculations *(v4.1)*](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
+* [Disable complex calculations **(v4.1)**](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
