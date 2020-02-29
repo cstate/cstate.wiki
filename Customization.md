@@ -143,7 +143,7 @@ In your website `config.yml` file, change the `disableComplexCalculations` boole
   disableComplexCalculations: false
 ```
 
-### Auto-refresh
+### Auto-refresh *(discontinued)*
 
 Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does nothing but refresh the page; it does not send alerts! However, it may still be useful and cause users to refresh less.
 
