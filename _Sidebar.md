@@ -11,6 +11,7 @@
 * [Tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs)
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
 * [Disable complex calculations **(v4.1)**](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
+* [Hiding incident history **(v4.2)**](https://github.com/cstate/cstate/wiki/Customization#hiding-incident-history-v42)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
