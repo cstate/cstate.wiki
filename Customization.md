@@ -143,6 +143,27 @@ In your website `config.yml` file, change the `disableComplexCalculations` boole
   disableComplexCalculations: false
 ```
 
+
+
+### Hiding incident history **(v4.2)**
+
+In your website `config.yml` file, change the `disableIncidentHistory` boolean (use `true` or `false`).
+
+```yaml
+  # Should incident history be hidden?
+  #
+  # By disabling the incident history, you also disable
+  # the RSS feed. To ensure no incidents are shown, you
+  # should delete them after they are resolved. This option
+  # overrides any other options that tailor your incident
+  # history’s look.
+  #
+  # Default: `false`
+  # BOOLEAN; `true`, `false`
+  disableIncidentHistory: false
+```
+
+
 ### Auto-refresh *(discontinued)*
 
 Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does nothing but refresh the page; it does not send alerts! However, it may still be useful and cause users to refresh less.
