@@ -2,7 +2,7 @@
 
 ## Available translations
 
-You can view all the available translations by going into the `themes/i18n` folder. The file names for each (like `en` or `lt`) show what code you’ll need to use.
+You can [view all the available translations by going into the `themes/i18n` folder (just click this link)](https://github.com/cstate/cstate/tree/master/i18n). The file names for each (like `en` or `lt`) show what code you’ll need to use.
 
 > ⚠ If you add a code that doesn’t exist, cState will just not show any text. So don’t do that. It should also be noted that, **translations not optimized for your version may not show all required text.**
 
