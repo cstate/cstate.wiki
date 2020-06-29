@@ -2,6 +2,18 @@ Thanks to @Nevexo, one of the contributors for the project, **starting with cSta
 
 **We still recommend using cState as a serverless option because the author of cState can attempt to give support and guidance. This is just an alternative for effectively what is dynamic hosting instead of the standard static hosting.**
 
+***
+
+Adding a Dockerfile allows cState to operate without a serverless system, such as Netlify, but also makes development a little easier as you don't need to install the required dependencies onto your machine, such as Hugo. This can make development on non-UNIX based systems a little easier and removes the requirement of installing Hugo to develop cState.
+
+Docker support is achieved with two new files: `Dockerfile` & `docker/entrypoint.sh`.
+
+* **The Dockerfile** configures the Docker image, pulls cState and configures it for first run.
+* The Dockerfile will clone the example repo into the working directory & then install the files from this repo on top of it, this method could be improved in the future, but this solution allows the Dockerfile to work on the development environment, rather than using the submodules within the example repo.
+* **The entrypoint script** file exists to build cstate on every startup. This is required as all files are compiled into the public directory.
+Once building is finished the public files are moved into NGINX's working directory and the server starts.
+
+— @Nevexo 
 
 ## Installing cState with Docker
 
@@ -57,4 +69,3 @@ And now cState is up with Docker, NGINX.
 
 The Docker file first sets up a little Linux server that comes with NGINX. Then there's a line `RUN apk add hugo` which then stalls `hugo`. The Docker file also copies the entrypoint script into the startup folder of the container, so when the container starts, it runs `hugo` on the source files and compiles everything that was compiled into the running directory of NGINX so that it can be accessed.
 
-## 
