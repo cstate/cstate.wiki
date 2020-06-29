@@ -1,5 +1,26 @@
 > Use the [README](https://github.com/cstate/cstate/blob/master/README.md) to get some basic information about cState.
 
+### Usage
+
+**[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
+
+* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
+* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
+
+**[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
+
+**[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
+
+**[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
+* [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
+* [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
+
+**[Badges for showing status on external sites *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
+
+**[API *(v4.0)*](https://github.com/cstate/cstate/wiki/API)**
+
+**[Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Docker)**
+
 ### Customization
 
 **[Basic](https://github.com/mistermantas/cstate/wiki/Customization#basic)**
@@ -32,22 +53,7 @@
 * [File storage](https://github.com/mistermantas/cstate/wiki/Customization#file-storage)
 * [Custom HTML](https://github.com/mistermantas/cstate/wiki/Customization#custom-html)
 
-### Usage
 
-**[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
-
-* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
-* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
-
-**[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
-
-**[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
-
-**[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
-* [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
-* [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
-
-**[API *(v4.0)*](https://github.com/cstate/cstate/wiki/API)**
 
 ### Translations
 
@@ -55,6 +61,3 @@
 
 **[Add your own](https://github.com/cstate/cstate/wiki/Translations#add-your-translations)**
 
-### Experimental
-
-**[Badges *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
