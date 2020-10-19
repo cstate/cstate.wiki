@@ -520,6 +520,8 @@ To read more about how Hugo handles folder structure, [visit their docs](https:/
 
 After its introduction in version 2.0, custom HTML support has been very fleshed out, allowing the addition of any kind of code in many places, without altering the cState core.
 
+**Make sure `Site.Params.enableCustomHTML` is true. Add (if it's not there already) `enableCustomHTML: true` under the `Params:` tree.**
+
 #### Where custom HTML can be added
 
 ***
@@ -528,7 +530,7 @@ After its introduction in version 2.0, custom HTML support has been very fleshed
 
 You can add meta tags, custom styling, and any other type of HTML that should be loaded as soon as possible and hidden from the user.
 
-> This file should be housed inside your website directory: `partials/custom/meta.html`.
+> This file should be housed inside your website directory: `layouts/partials/custom/meta.html`.
 
 ```html
     …
@@ -542,28 +544,28 @@ You can add meta tags, custom styling, and any other type of HTML that should be
 You can custom scripting & styling and any other type of HTML that should be shown below or above the default header.
 
 > These files should be housed inside your website directory:
-> + `partials/custom/above-header.html`
-> + `partials/custom/below-header.html`
+> + `layouts/partials/custom/above-header.html`
+> + `layouts/partials/custom/below-header.html`
 
 ##### Above or below `<div class="footer">`
 
 You can custom scripting & styling and any other type of HTML that should be shown / loaded last.
 
 > These files should be housed inside your website directory:
-> + `partials/custom/above-footer.html`
-> + `partials/custom/below-footer.html`
+> + `layouts/partials/custom/above-footer.html`
+> + `layouts/partials/custom/below-footer.html`
 
 ##### Bottom of `<div class="summary">`
 
 You can add custom metrics and any other type of HTML that should be shown below the components.
 
-> This file should be housed inside your website directory: `partials/custom/summary.html`.
+> This file should be housed inside your website directory: `layouts/partials/custom/summary.html`.
 
 ***
 
 #### Replacing other partials
 
-> This is a potentially destructive action. Do not attempt to do this unless you are a developer.
+> This is a potentially destructive action. **Do not attempt to do this unless you are a somewhat knowledgeable developer.**
 
 Every file in the cState core under `layouts` can be overwritten from your own website’s `layouts` folder. This can be useful, for example, when you want to replace the header or footer.
 
