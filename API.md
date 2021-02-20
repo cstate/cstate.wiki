@@ -2,6 +2,8 @@
 
 [Information for v4 only](https://github.com/cstate/cstate/wiki/API-v4)
 
+## General for v5
+
 * Information is delivered in JSON (RFC 4627).
 * All links will end in `/index.json`.
 * The Content-Type header is: `application/json; charset=utf-8`.
