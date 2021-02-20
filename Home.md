@@ -17,9 +17,12 @@
 
 **[Badges for showing status on external sites *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
 
-**[API *(v4.0)*](https://github.com/cstate/cstate/wiki/API)**
+**[API *(v5)*](https://github.com/cstate/cstate/wiki/API)**  
+[API *(v4)*](https://github.com/cstate/cstate/wiki/API-v4)
 
-**[Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Docker)**
+**[Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)**  
+[Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Outdated-Docker-Documentation-for-v4.3)
+
 
 ### Customization
 
