@@ -1,31 +1,16 @@
 **The read-only API is available starting from version 4.**
 
+[Information for v4 only](https://github.com/cstate/cstate/wiki/API-v4)
+
 * Information is delivered in JSON (RFC 4627).
 * All links will end in `/index.json`.
 * The Content-Type header is: `application/json; charset=utf-8`.
 * The output may not always be clean (you may see empty lines, commas on the next line for no reason, and so forth). This is because the JSON is generated similarly to a HTML page (but with the right headers and so forth). At the time of writing, there is no obvious fix to this problem.
 * The status will basically always respond with 200 - OK.
    * Because cState is static, the only **error code** it can really respond with is 404 - Not Found. If there is an error or mistake in the final JSON, the site will likely just not build, or the value will be `<no value>`, etc.
-* This is an experimental feature, but it should work without many glitches.
 * Please report bugs, if you catch them!
 
-The code for activating badges and the API (if you are on v4 but started from an earlier version):
 
-```yml
-outputs:
-  page:
-    - html
-    - json
-  section:
-    - html
-    - json
-    - rss
-  home:
-    - html
-    - json
-    - rss
-    - svg
-```
 
 ## Getting basic information and summaries
 
