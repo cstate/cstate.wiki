@@ -148,6 +148,15 @@ Netlify CMS has a tab for creating and editing Pages.
 
 Incidents are simply Markdown files (like `test-issue.md`) that are under `content/issues/`. They are formatted in such a way that cState can recognize the inputted data and generate your status page appropriately.
 
+### Who this is for
+
+If you are more technically inclined or do not want to be tied to a freemium CMS/specific hosting, with this method you can:
+
+* Edit files on your own computer as with any text file
+* Edit on GitHub.com, GitLab.com, or similar (assuming the site is built by GitLab Pages, Netlify, Vercel, etc)
+
+### Creating issue files
+
 So, if you want to add a new issue, you will create a file such as `major-us-east-outage.md` then set it up with the right data, like this:
 
 ```md
@@ -186,11 +195,13 @@ Apart from obvious Markdown formatting (like `*italic*, **bold**), you can also 
 
 All that may seem daunting, as it requires you to push the changed Git repository to GitHub, GitLab, or whatever else you are using.
 
-With tools like prose.io & Netlify CMS, creating issues can be less of a pain.
+With tools that provide a CMS-like UI, creating issues can be less of a pain.
 
-### prose.io
+### Forestry.io
 
-Setting up prose.io with your cState repo takes no effort, as it's seamlessly integrated with your Git experience. Just make sure that you define the right metadata.
+[Forestry](https://forestry.io/) is a great alternative to Netlify CMS as it offers a much smoother UI and login experience. It is not completely free, however.
+
+[Read more about setup here](https://forestry.io/docs/quickstart/configure-cms/) and contact Forestry for support; as of v5 cState does not officially have default Forestry CMS files, but it works absolutely fine if you edit the fields you wish to use!
 
 ### Netlify CMS
 
@@ -213,5 +224,7 @@ Setting up prose.io with your cState repo takes no effort, as it's seamlessly in
 ## Setting up monitoring
 
 cState does not have monitoring built-in at this point in time. It is supposed to be a hub for getting up to date information about downtime and analyzing it. You may use a free service such as [Uptime Robot](https://uptimerobot.com) to track uptime and link to their monitoring tools with [custom tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs).
+
+**However, [our community has something that might work for you — see this discussion](https://github.com/cstate/cstate/issues/124).**
 
 If you use another monitoring tool that has a small embed, you can also use [custom HTML partials on the systems](https://github.com/mistermantas/cstate/wiki/Customization#systems) to add monitoring right under the title of the component.
