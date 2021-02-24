@@ -42,6 +42,7 @@
 * [Relative time **(v5)**](https://github.com/cstate/cstate/wiki/Customization#relative-time-v50)
 * [Skip seconds **(v5)**](https://github.com/cstate/cstate/wiki/Customization#skip-seconds-v50)
 * [Changing date formats **(v3)**](https://github.com/cstate/cstate/wiki/Customization#changing-date-formats-v30)
+* [Last modified **(v5)**](https://github.com/cstate/cstate/wiki/Customization#last-modified-v50)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
