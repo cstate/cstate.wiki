@@ -64,27 +64,6 @@ In your website `config.yml` file, change the `description` string.
 description: We continuously monitor the status of our services and if there are any interruptions, a note will be posted here.
 ```
 
-### Changing date formats _(v3.0)_
-
-You can choose to use a different date format for issues and other parts of cState.
-
-*Please follow Golang/Hugo standards for this date format:* [docs](https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference).
-
-In your website `config.yml` file, change the `dateFormat` and `shortDateFormat` values accordingly.
-
-```yml
-# What date format to use?
-#
-# Hugo formatting docs:
-# https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
-#
-# Technical: GOLANG/HUGO .Date.Format & dateFormat
-#
-# dateFormat Default: “January 02, 2006 at 3:04 PM”
-# shortDateFormat Default: “15:04 — Jan 2"
-dateFormat: January 2, 2006 at 3:04 PM
-shortDateFormat: 15:04 — Jan 2
-```
 
 ### Tabs
 
@@ -185,6 +164,81 @@ In your website `config.yml` file, change the `autoRefresh` boolean (use `true` 
 # Default: true
 # BOOLEAN; `true`, `false`
 autoRefresh: true
+```
+
+## Time
+
+
+
+### Relative time _(v5.0)_
+
+**If you have relative time turned on, date formats will not be shown EXCEPT for cases where the user has disabled JavaScript or relative time cannot be shown due to other reasons (i.e. the default `track` shortcode as of v5.0.0 does not use relative time).**
+
+In your website `config.yml` file, change the `useRelativeTime` boolean (use `true` or `false`).
+
+```yml
+# What date format to use?
+#
+# Hugo formatting docs:
+# https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
+#
+# Technical: GOLANG/HUGO .Date.Format & dateFormat
+#
+# dateFormat Default: “January 02, 2006 at 3:04 PM”
+# shortDateFormat Default: “15:04 — Jan 2"
+dateFormat: January 2, 2006 at 3:04 PM
+shortDateFormat: 15:04 — Jan 2
+```
+
+### Skip seconds _(v5.0)_
+
+Another option alongside `useRelativeTime` is `skipSeconds`. This option is irrelevant if you are not using relative time.
+
+> With option ON (true): "Last checked <1 min ago"
+>
+> With option OFF (false; default): "Last checked 20s ago"
+
+In your website `config.yml` file, change the `skipSeconds` boolean (use `true` or `false`).
+
+
+```yml
+  # If enabled, doesn't show seconds on relative times.
+  #
+  # With option ON (true):
+  # "Last checked <1 min ago"
+  #
+  # With option OFF (false; default):
+  # "Last checked 20s ago"
+  #
+  # Default: `false`
+  # BOOLEAN; `true`, `false`
+  skipSeconds: false
+```
+
+### Changing date formats _(v3.0)_
+
+You can choose to use a different date format for issues and other parts of cState.
+
+**If you have relative time turned on, date formats will not be shown EXCEPT for cases where the user has disabled JavaScript or relative time cannot be shown due to other reasons (i.e. the default `track` shortcode as of v5.0.0 does not use relative time).**
+
+The default thus, in v5, has changed to include "UTC" at the end.
+
+*Please follow Golang/Hugo standards for this date format:* [docs](https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference).
+
+In your website `config.yml` file, change the `dateFormat` and `shortDateFormat` values accordingly.
+
+```yml
+# What date format to use?
+#
+# Hugo formatting docs:
+# https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
+#
+# Technical: GOLANG/HUGO .Date.Format & dateFormat
+#
+# dateFormat Default: “January 02, 2006 at 3:04 PM”
+# shortDateFormat Default: “15:04 — Jan 2"
+dateFormat: January 2, 2006 at 3:04 PM
+shortDateFormat: 15:04 — Jan 2
 ```
 
 ## Systems
