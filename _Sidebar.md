@@ -15,7 +15,9 @@
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
 
-**[Badges for showing status on external sites *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
+**[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
+
+**[External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)**
 
 **[API *(v5)*](https://github.com/cstate/cstate/wiki/API)**  
 [API *(v4)*](https://github.com/cstate/cstate/wiki/API-v4)
