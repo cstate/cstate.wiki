@@ -15,7 +15,9 @@
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
 
-**[Badges for showing status on external sites *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
+**[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
+
+**[External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)**
 
 **[API *(v5)*](https://github.com/cstate/cstate/wiki/API)**  
 [API *(v4)*](https://github.com/cstate/cstate/wiki/API-v4)
@@ -42,6 +44,7 @@
 * [Relative time **(v5)**](https://github.com/cstate/cstate/wiki/Customization#relative-time-v50)
 * [Skip seconds **(v5)**](https://github.com/cstate/cstate/wiki/Customization#skip-seconds-v50)
 * [Changing date formats **(v3)**](https://github.com/cstate/cstate/wiki/Customization#changing-date-formats-v30)
+* [Last modified **(v5)**](https://github.com/cstate/cstate/wiki/Customization#last-modified-v50)
 
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
