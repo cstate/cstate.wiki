@@ -1,8 +1,5 @@
-**The read-only API is available starting from version 4.**
-
-[Information for v4 only](https://github.com/cstate/cstate/wiki/API-v4)
-
-## General for v5
+The read-only API is available starting from version 4 of cState. [You can read about v4's API (which is version 1.0.0)](https://github.com/cstate/cstate/wiki/API-v4). This page is about the latest version of the API, v2.0, for cState v5.
+ 
 
 * Information is delivered in JSON (RFC 4627).
 * All links will end in `/index.json`.
