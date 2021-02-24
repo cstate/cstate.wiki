@@ -37,6 +37,12 @@
 * [Disable complex calculations **(v4.1)**](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
 * [Hiding incident history **(v4.2)**](https://github.com/cstate/cstate/wiki/Customization#hiding-incident-history-v42)
 
+**[Time](https://github.com/cstate/cstate/wiki/Customization#time)**
+
+* [Relative time **(v5)**](https://github.com/cstate/cstate/wiki/Customization#relative-time-v50)
+* [Skip seconds **(v5)**](https://github.com/cstate/cstate/wiki/Customization#skip-seconds-v50)
+* [Changing date formats **(v3)**](https://github.com/cstate/cstate/wiki/Customization#changing-date-formats-v30)
+
 **[Systems](https://github.com/mistermantas/cstate/wiki/Customization#systems)**
 
 **[Categories *(v4.0)*](https://github.com/mistermantas/cstate/wiki/Customization#categories-v40)**
