@@ -266,6 +266,22 @@ In version 2 of the API, there is a `lastMod` string. The date seems to be calcu
 
 This information is currently only accessible through the API, but you can add it to a template manually with `{{ .Lastmod }}`.
 
+**Make sure `enableGitInfo` is enabled. It is on all new sites from v5.**
+
+```
+# For features like Last modified, you
+# need to use a Git repository. If you
+# are using Netlify, you are already
+# using Git (with GitHub, GitLab, etc)
+#
+# So, should Git information be used
+# for this website?
+#
+# We recommend to keep this at `true`.
+# BOOLEAN; `true`, `false`
+enableGitInfo: true
+```
+
 Further reading:
 
 * https://discourse.gohugo.io/t/rendering-lastmod-date/13968
