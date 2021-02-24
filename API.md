@@ -1,3 +1,5 @@
+## Hello
+
 The read-only API is available starting from version 4 of cState. [You can read about v4's API (which is version 1.0.0)](https://github.com/cstate/cstate/wiki/API-v4).
 
 This page is about the latest version of the API, v2.0, for cState v5.
@@ -9,6 +11,18 @@ This page is about the latest version of the API, v2.0, for cState v5.
 * The status will basically always respond with 200 - OK.
    * Because cState is static, the only **error code** it can really respond with is 404 - Not Found. If there is an error or mistake in the final JSON, the site will likely just not build, or the value will be `<no value>`, etc.
 * Please report bugs, if you catch them!
+
+## What's new?
+
+### v2.0
+
+* example.com/index.json (homepage) now shows a system's status and system's unresolvedIssues
+* for all issues (is: issue) the informational variable is now a boolean true/false. no more <no value>
+* likewise, the resolved variable is no longer a string surrounded by "", but an actual boolean
+* added lastmod to issues
+* there is generally less whitespace
+* added custom tab links to homepage index.json
+* reordered to have more important info up top
 
 ## Capabilities
 
