@@ -260,6 +260,19 @@ dateFormat: January 2, 2006 at 3:04 PM
 shortDateFormat: 15:04 — Jan 2
 ```
 
+### Last modified _(v5.0)_
+
+In version 2 of the API, there is a `lastMod` string. The date seems to be calculated based on Git data.
+
+This information is currently only accessible through the API, but you can add it to a template manually with `{{ .Lastmod }}`.
+
+Further reading:
+
+* https://discourse.gohugo.io/t/rendering-lastmod-date/13968
+* https://mertbakir.gitlab.io/hugo/last-modified-date-in-hugo/
+* https://discourse.gohugo.io/t/adding-last-modified-git-status-to-pages/25402
+
+
 ## Systems
 
 A very core part of cState is the components you have on your status page. They are defined much like custom tabs and can be changed from your site’s `config.yml` file.
