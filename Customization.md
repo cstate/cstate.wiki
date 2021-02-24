@@ -172,6 +172,12 @@ autoRefresh: true
 
 ### Relative time _(v5.0)_
 
+Relative time shows x min ago instead of a date.
+ 
+**IMPORTANT**: In the frontmatter, the dates MUST be in the UTC time zone for this to work preperly. If you use Netlify CMS, all good — the CMS picks UTC time by default. Otherwise, there may be very inaccurate times if multiple time zones are in your issue files.
+
+**FOR YOUR CONSIDERATION**: This feature was introduced in v5. It may be a breaking change in the case when you wish to use relative time but old issues do not have UTC time (and therefore are out of sync by ±24 hours)
+
 **If you have relative time turned on, date formats will not be shown EXCEPT for cases where the user has disabled JavaScript or relative time cannot be shown due to other reasons (i.e. the default `track` shortcode as of v5.0.0 does not use relative time).**
 
 In your website `config.yml` file, change the `useRelativeTime` boolean (use `true` or `false`).
