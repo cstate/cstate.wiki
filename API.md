@@ -24,6 +24,20 @@ This page is about the latest version of the API, v2.0, for cState v5.
 * added custom tab links to homepage index.json
 * reordered to have more important info up top
 
+Along with the release of v2, by default, there should be no more CORS issues (meaning the API is fully usable on other sites and domains).
+
+Add this to your netlify.toml for your site if you don't have it already:
+
+```toml
+
+[[headers]]
+    for = "/*.json"
+    [headers.values]
+      Access-Control-Allow-Origin = "*"
+```
+
+Docs: https://docs.netlify.com/routing/headers/#multi-value-headers
+
 ## Capabilities
 
 * The homepage URL + `/index.json`
