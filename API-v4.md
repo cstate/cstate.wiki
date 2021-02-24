@@ -1,4 +1,4 @@
-## This is the API page for the version 4 of cState. For other versions, [view the updated page](https://github.com/cstate/cstate/wiki/API)
+## This is the API page for the version 4 of cState (API Version `1.0.0`). For other versions, [view the updated page](https://github.com/cstate/cstate/wiki/API)
 
 **The read-only API is available starting from version 4.**
 
