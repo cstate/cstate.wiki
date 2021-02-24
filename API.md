@@ -56,5 +56,8 @@ E.g. with issue: https://cstate.mnts.lt/issues/2018-05-25-us-east-conn-issues/in
 
 >     * Getting a list of a certain type of pages
 
-E.g.: homepage URL + `/issues/index.json` for all issues  
-E.g.: https://cstate.mnts.lt/issues/index.json   (this isn't working while v5 is in testing)
+Homepage URL + `/<LIST>/index.json`
+
+E.g.: https://cstate.mnts.lt/issues/index.json    
+
+E.g.: https://cstate.mnts.lt/affected/API/index.json  
