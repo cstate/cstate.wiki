@@ -26,21 +26,22 @@ This page is about the latest version of the API, v2.0, for cState v5.
 
 ## Capabilities
 
-* homepage + /index.json
-     * Getting meta information about the website (basic, meta, versions, etc)
-     * Summary of the status and status for each component/system
+* The homepage URL + `/index.json`
 * specific page
-     * Getting content and characteristics of a static page (issue or simple page)
 * lists
-     * Getting a list of a certain type of pages (e.g.: homepage URL + `/issues/index.json` for all issues)
 
-## Getting basic information and summaries
 
-The homepage URL + `/index.json`
+
+### The homepage URL + `/index.json`
+
+>     * Getting meta information about the website (basic, meta, versions, etc)
+>     * Summary of the status and status for each component/system
 
 E.g.: https://cstate.mnts.lt/index.json
 
-## Getting a page (issue or regular page)
+### Getting a page (issue or regular page)
+
+>     * Getting content and characteristics of a static page (issue or simple page)
 
 Add `/index.json` to the end of the URL. For example, if you have a permalink like this: `http://localhost:1313/issues/2018-05-25-us-east-conn-issues/` it’ll be `http://localhost:1313/issues/2018-05-25-us-east-conn-issues/index.json`.
 
@@ -48,5 +49,12 @@ You will then be shown the `.Content` and essential frontmatter information.
  
 Link of the page + `/index.json`
 
-E.g. with page: https://cstate.mnts.lt/pages/example-page/index.json
+E.g. with page: https://cstate.mnts.lt/pages/example-page/index.json  
 E.g. with issue: https://cstate.mnts.lt/issues/2018-05-25-us-east-conn-issues/index.json
+
+### Lists
+
+>     * Getting a list of a certain type of pages
+
+E.g.: homepage URL + `/issues/index.json` for all issues  
+E.g.: https://cstate.mnts.lt/issues/index.json   (this isn't working while v5 is in testing)
