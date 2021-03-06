@@ -4,9 +4,6 @@
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
 
-* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
-* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
-
 **[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
 
 **[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
@@ -24,6 +21,14 @@
 
 **[Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)**  
 [Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Outdated-Docker-Documentation-for-v4.3)
+
+
+**[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
+
+* [Migrating from **v4 to v5**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
+* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
+* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
+
 
 
 ### Customization
