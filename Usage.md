@@ -23,7 +23,8 @@ config.yml
 
 The cState core is housed under the `cstate/` directory and synced with this repository.
 
-cState is tested with Hugo 0.41 as the minimum version. It may not function in earlier releases.
+**Requirements differ by version (they are listed in the README) and you [can also look at migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**
+
 
 ## Altering configuration file
 
