@@ -137,7 +137,7 @@ cState does not have monitoring built-in at this point in time. It is supposed t
 
 If you use another monitoring tool that has a small embed, you can also use [custom HTML partials on the systems](https://github.com/mistermantas/cstate/wiki/Customization#systems) to add monitoring right under the title of the component.
 
-
+[CF Workers has a monitoring site tool you can use for free.](https://github.com/eidam/cf-workers-status-page)
 
 
 ## Migration guides
