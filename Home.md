@@ -12,6 +12,8 @@
 * [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
 * [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
 
+**[Setting up monitoring](https://github.com/cstate/cstate/wiki/Usage#setting-up-monitoring)**
+
 **[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
 
 **[External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)**
