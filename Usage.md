@@ -139,6 +139,9 @@ If you use another monitoring tool that has a small embed, you can also use [cus
 
 [CF Workers has a monitoring site tool you can use for free.](https://github.com/eidam/cf-workers-status-page)
 
+Just keep in mind that on the free plan you have to change the wrangler.toml and CRON to ping the servers, at most, every 2 minutes.
+
+https://github.com/eidam/cf-workers-status-page#workers-kv-free-tier
 
 ## Migration guides
 
