@@ -133,7 +133,7 @@ With tools that provide a CMS-like UI, creating issues can be less of a pain.
 
 cState does not have monitoring built-in at this point in time. It is supposed to be a hub for getting up to date information about downtime and analyzing it. You may use a free service such as [Uptime Robot](https://uptimerobot.com) to track uptime and link to their monitoring tools with [custom tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs).
 
-**However, [our community has something that might work for you — see this discussion](https://github.com/cstate/cstate/issues/124).**
+**However, [our community has something that might work for you — see this discussion](https://github.com/cstate/cstate/issues/124) and [this one](https://github.com/cstate/cstate/issues/198) for your options.**
 
 If you use another monitoring tool that has a small embed, you can also use [custom HTML partials on the systems](https://github.com/mistermantas/cstate/wiki/Customization#systems) to add monitoring right under the title of the component.
 
