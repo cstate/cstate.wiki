@@ -126,7 +126,7 @@ With tools that provide a CMS-like UI, creating issues can be less of a pain.
 
 ##### Notes
 
-1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious dcownside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
+1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious downside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
 2. It’s also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
 
 ## Setting up monitoring
