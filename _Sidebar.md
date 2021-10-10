@@ -4,6 +4,9 @@
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
 
+[Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)
+[Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Outdated-Docker-Documentation-for-v4.3)
+
 **[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
 
 **[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
@@ -14,6 +17,10 @@
 
 **[Documenting dev experiments](https://github.com/cstate/cstate/issues/189)**
 
+**[Announcing maintenance. Informational posts (pinned or not) *[v5.2+]*](https://github.com/cstate/cstate/wiki/Usage#announcing-maintenance-informational-posts-pinned-or-not-v52)**
+
+Integrations:
+
 **[Setting up monitoring](https://github.com/cstate/cstate/wiki/Usage#setting-up-monitoring)**
 
 **[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
@@ -22,10 +29,6 @@
 
 **[API *(v5)*](https://github.com/cstate/cstate/wiki/API)**  
 [API *(v4)*](https://github.com/cstate/cstate/wiki/API-v4)
-
-**[Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)**  
-[Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Outdated-Docker-Documentation-for-v4.3)
-
 
 **[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
 
