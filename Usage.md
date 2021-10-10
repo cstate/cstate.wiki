@@ -149,7 +149,7 @@ Informational posts were introduced in v4.
 
 [In v5.2, they can be pinned if you want to announce upcoming maintenance without changing status](https://github.com/cstate/cstate/issues/205).
 
-Informational pages need a title, date, and a boolean of `informational: true` and/or `pin: true` boolean in the frontmatter.
+Informational pages need a title, date, a `section: issue` definition, and a boolean of `informational: true` and/or `pin: true` boolean in the frontmatter.
 
 
 ```md
