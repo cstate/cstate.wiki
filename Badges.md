@@ -1,4 +1,4 @@
-In v4.1, a cState badge is available at `baseURL.example.com/index.svg`.
+In v4.1, a cState badge for the general status is available at `baseURL.example.com/index.svg`.
 
 In v5.1, you can access badges for individual components. Please make sure you have the correct setup as per the code snippet below. Then go to `baseURL.example.com/affected/api/index.svg` (or basically just click open your status page, click on one component (in this case it's API) and then add `/index.svg` to the end of the link.
 
