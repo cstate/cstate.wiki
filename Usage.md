@@ -143,6 +143,26 @@ Just keep in mind that on the free plan you have to change the wrangler.toml and
 
 https://github.com/eidam/cf-workers-status-page#workers-kv-free-tier
 
+## Announcing maintenance. Informational posts (pinned or not) [v5.2+]
+
+Informational posts were introduced in v4.
+
+[In v5.2, they can be pinned if you want to announce upcoming maintenance without changing status](https://github.com/cstate/cstate/issues/205).
+
+Informational pages need a title, date, and a boolean of `informational: true` and/or `pin: true` boolean in the frontmatter.
+
+
+```md
+---
+title: Maintenance on Feb 30
+date: 2017-02-30 14:30:00 
+informational: true
+pin: true
+---
+
+Hello, this is an informational post that everyone can see at the top.
+```
+
 ## Migration guides
 
 **How can I see what version of cState I have?**  
