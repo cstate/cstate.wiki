@@ -76,7 +76,7 @@ resolvedWhen: 2017-02-30 16:00:00
 severity: down
 affected:
   - API
-section: post
+section: issue
 —
 
 *Monitoring* - After hitting the ole reboot button Example Chat App is now recovering. We’re going to continue to monitor as everyone reconnects. {{< track "2018-04-13 16:50:00" >}}
