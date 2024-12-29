@@ -21,16 +21,17 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 **[Adding or editing pages](https://github.com/cstate/cstate/wiki/Usage#adding-or-editing-pages)**
 
 **[Creating incidents](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)**
-* [Method 1](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
-* [Method 2](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
+* [Method 1 - Create a new file manually](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-1)
+* [Method 2 - Create incident with CLI / SSH](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-2)
+* [Method 3 – Create incident from Web UI](https://github.com/mistermantas/cstate/wiki/Usage#creating-incidents-method-3)
+
+**[Create incidents automatically – Setting up monitoring](https://github.com/cstate/cstate/wiki/Usage#setting-up-monitoring)**
 
 **[Documenting dev experiments](https://github.com/cstate/cstate/issues/189)**
 
 **[Announcing maintenance. Informational posts (pinned or not) *[v5.2+]*](https://github.com/cstate/cstate/wiki/Usage#announcing-maintenance-informational-posts-pinned-or-not-v52)**
 
 Integrations:
-
-**[Setting up monitoring](https://github.com/cstate/cstate/wiki/Usage#setting-up-monitoring)**
 
 **[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
 
