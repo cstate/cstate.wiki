@@ -3,12 +3,10 @@
 ### Tools
 
 * cState Core (you are here)
+     * [Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)
 * [cState HTML Embed](https://github.com/cstate/html-embed)
 * [cState CLI](https://github.com/cstate/cstate-cli)
 * [cState Monitor Bot](https://github.com/cstate/monitorbot)
-* [Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)
-* [External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)
-
 
 Please note the Monitor Bot and CLI tools work best with cState version 6 and up.
 
