@@ -30,7 +30,7 @@ The cState core is housed under the `cstate/` directory and synced with this rep
 
 The `config.yml` is just a text document like any other and it [follows the standard YAML rules](https://codebeautify.org/yaml-validator).
 
-If you do not like spoopy files, use Netlify CMS. See [how to enable it here](https://github.com/cstate/cstate/wiki/Usage#netlify-cms).
+The configuration file hosts most of the options you will want to change on your status page.
 
 ## Adding or editing pages
 
