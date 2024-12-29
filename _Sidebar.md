@@ -14,6 +14,7 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
 
 [Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)
+
 [Docker *(v4.3)*](https://github.com/cstate/cstate/wiki/Outdated-Docker-Documentation-for-v4.3)
 
 **[Altering configuration file](https://github.com/cstate/cstate/wiki/Usage#altering-configuration-file)**
