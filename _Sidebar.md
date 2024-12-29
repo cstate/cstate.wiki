@@ -60,6 +60,7 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
 * [Disable complex calculations **(v4.1)**](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
 * [Hiding incident history **(v4.2)**](https://github.com/cstate/cstate/wiki/Customization#hiding-incident-history-v42)
+* [Customize incident history display **(v6)**](https://github.com/cstate/cstate/wiki/Customization#change-incident-history-display-v60)
 * [Uptime histogram **(v6)**](https://github.com/cstate/cstate/wiki/Customization#uptime-histogram-v6)
 
 **[Time](https://github.com/cstate/cstate/wiki/Customization#time)**
