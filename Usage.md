@@ -23,7 +23,7 @@ config.yml
 
 The cState core is housed under the `cstate/` directory and synced with this repository.
 
-**Requirements differ by version (they are listed in the README) and you [can also look at migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**
+Not using the latest version but want to update? [Look at the migration guides here.](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**
 
 
 ## Altering configuration file
