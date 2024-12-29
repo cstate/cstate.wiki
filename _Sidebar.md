@@ -1,5 +1,14 @@
 > Use the [README](https://github.com/cstate/cstate/blob/master/README.md) to get some basic information about cState.
 
+### Tools
+
+* cState Core (you are here)
+* [cState HTML Embed](https://github.com/cstate/html-embed)
+* [cState CLI](https://github.com/cstate/cstate-cli)
+* [cState Monitor Bot](https://github.com/cstate/monitorbot)
+
+Please note the Monitor Bot and CLI tools work best with cState version 6 and up.
+
 ### Usage
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
