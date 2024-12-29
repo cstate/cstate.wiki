@@ -567,7 +567,48 @@ In your website `config.yml` file, change the `incidentPostsPerPage` numeric val
 incidentPostsPerPage: 10
 ```
 
-### Enable sorting / archives by year or month _(v4.0)_
+### Change incident history display _(v6.0)_
+
+In v6, the homepage of the status page is now always paginated and uses `incidentPostsPerPage` to set the pagination number (when to cut off to the next page).
+
+Full lists are now only shown under the /issues/ page. It is accessible from the homepage of course.
+
+What is also new is you can hide incidents older than some amount of years by defining a `incidentMaxAgeYears`. For example, incidents older than from 6 years ago can be hidden. Note: this does not mean they are no longer accessible. If you still have the issue link, you can still access it. So it is purely for cleaning up the look of the full incident history page.
+
+```
+  # Should incident history be separated
+  # in the archive view by year or month?
+  #
+  # Only takes affect on /issues/ page.
+  #
+  # Default: `yearly`
+  # STRING; `monthly`, `yearly`
+  incidentHistoryFormat: "yearly"
+
+  # Introduced in v6, you can hide
+  # incidents that are older than
+  # this number of years.
+  #
+  # Note: this does not mean they
+  # are no longer accessible.
+  # If you still have the issue
+  # link, you can still access it.
+  #
+  # We recommend to keep this at `6`.
+  # This will hide incidents older
+  # than 6 years on /issues/ archive.
+  #
+  # To disable this feature, comment
+  # out the line below.
+  #
+  # Default: `6`
+  # NUMERIC; Default: `10`
+  # incidentMaxAgeYears: 10
+```
+
+### Enable sorting / archives by year or month _(v4.0 - 5.0)_
+
+**This behavior is different in v6. Scroll up for v6.**
 
 ![Screenshot](https://user-images.githubusercontent.com/11616378/66257961-2e5ed680-e7a8-11e9-90af-c06239c44db5.png)
 
