@@ -56,12 +56,13 @@ Netlify CMS has a tab for creating and editing Pages.
 
 Incidents are simply Markdown files (like `test-issue.md`) that are under `content/issues/`. They are formatted in such a way that cState can recognize the inputted data and generate your status page appropriately.
 
-### Who this is for
+**If you want to simply try out cState as easily and quickly as possibly, simply edit the files under /content/**
 
-If you are more technically inclined or do not want to be tied to a freemium CMS/specific hosting, with this method you can:
+What's fun is this means cState is easily hackable and portable:
 
-* Edit files on your own computer as with any text file
-* Edit on GitHub.com, GitLab.com, or similar (assuming the site is built by GitLab Pages, Netlify, Vercel, etc)
+* you can edit files on your own computer as with any text file on any IDE
+* you can edit on GitHub.com, GitLab.com, or similar hosted platforms
+* you can even use codespaces and VS Code online
 
 ### Creating issue files
 
@@ -94,44 +95,16 @@ Time to break that down.
 `affected`. Add the items that were present in the config file which should alter the status of each individual system (component). *(array, required)*  
 `section`. This must be `issue`, so that Hugo treats it as one. *(required)*  
 `informational`. Makes issue look more like a blog post and removes any references to downtime length. *(boolean, v4 onwards)*  
+`automated`. Starting v6 issues can be marked as automatically created by a bot.
 
 You may have also noticed that all this data is encapsulated within the bounds of three dashes `---`. Underneath that is some space for Markdown-formatted text. This is where you can detail the issue at hand and update your users on the status of the issue.
 
 Apart from obvious Markdown formatting (like `*italic*, **bold**), you can also embed dates using this shortcode: `{{< track "2018-04-13 15:54:00" >}}`. That is an ISO 8601 date. Keep in mind that you must define seconds.
 
+
 ## Creating incidents (method 2)
 
-All that may seem daunting, as it requires you to push the changed Git repository to GitHub, GitLab, or whatever else you are using.
-
-With tools that provide a CMS-like UI, creating issues can be less of a pain.
-
-### Forestry.io
-
-[Forestry](https://forestry.io/) is a great alternative to Netlify CMS as it offers a much smoother UI and login experience. It is not completely free, however.
-
-[Read more about setup here](https://forestry.io/docs/quickstart/configure-cms/) and contact Forestry for support; as of v5 cState does not officially have default Forestry CMS files, but it works absolutely fine if you edit the fields you wish to use!
-
-### Netlify CMS
-
-1. Deploy cState on Netlify as per the production instructions on the README.
-2. Enable **Identity**.
-3. Make sure **Invite only** is checked in Identity's settings. (Unless you need more than 5 people on the free plan, see note 1.)
-4. Enable **Git Gateway** and generate an access token for your cState repo. (You might want to enable SSO login, like with GitHub or Google, see note 2.)
-5. Go back to the main Identity screen and click **Invite users**. Send yourself an email.
-6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. **While later versions automatically redirect you with this link, if you have JavaScript turned off, or are using an older version, or the link just doesn't work, add `/admin/` so that it looks like this: `https://status.example.com/admin/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`** Now — setup your account!
-
-**This is it** — the next time you go to `/admin`, you’ll be able to create / manage issues.
-
-> 💡 As discussed in issue [#62](https://github.com/cstate/cstate/issues/62), email templates cannot be overriden by default. However, if in the Netlify Identity UI, you set the email templates to point to `netlify/confirmation.html`, `netlify/recovery.html`, `netlify/change.html`, and `netlify/invite.html`, all new users will receive the correct link every time, with JavaScript enabled or disabled. But Netlify CMS only works with JavaScript, so. Just a footnote.
-
-##### Notes
-
-1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious downside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
-2. It’s also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
-
-## Creating incidents (method 3)
-
- `cstate-cli` is here to make managing your cState status page a breeze! 🚀
+**`cstate-cli` is here to make managing your cState status page a breeze! 🚀**
 
 With cState v6, `cstate-cli`, a command-line tool designed to simplify creating and managing content for your **cState** status pages, is now also live.
 
@@ -167,6 +140,41 @@ cstate draft
 This will prompt you to choose a template and guide you through creating a new post.
 
 **Check out the full documentation and usage instructions in the [repo README here](https://github.com/cstate/cstate-cli).**
+
+## Creating incidents (method 3)
+
+**Web UI options**
+
+All that may seem daunting, as it requires you to push the changed Git repository to GitHub, GitLab, or whatever else you are using.
+
+With tools that provide a CMS-like UI, creating issues can be less of a pain. There is more setup however.
+
+### Forestry.io
+
+[Forestry](https://forestry.io/) is a great alternative to Netlify CMS as it offers a much smoother UI and login experience. It is not completely free, however.
+
+[Read more about setup here](https://forestry.io/docs/quickstart/configure-cms/) and contact Forestry for support; as of v5 cState does not officially have default Forestry CMS files, but it works absolutely fine if you edit the fields you wish to use!
+
+### Decap CMS (previously Netlify CMS with Netlify Identity)
+
+**This method may no longer work. It is deprecated starting v6.**
+
+1. Deploy cState on Netlify as per the production instructions on the README.
+2. Enable **Identity**.
+3. Make sure **Invite only** is checked in Identity's settings. (Unless you need more than 5 people on the free plan, see note 1.)
+4. Enable **Git Gateway** and generate an access token for your cState repo. (You might want to enable SSO login, like with GitHub or Google, see note 2.)
+5. Go back to the main Identity screen and click **Invite users**. Send yourself an email.
+6. From here on out, you should get a link like this: `https://status.example.com/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`. **While later versions automatically redirect you with this link, if you have JavaScript turned off, or are using an older version, or the link just doesn't work, add `/admin/` so that it looks like this: `https://status.example.com/admin/#invite_token=AKdyV8eXVInNXaWQ5mq1v6`** Now — setup your account!
+
+**This is it** — the next time you go to `/admin`, you’ll be able to create / manage issues.
+
+> 💡 As discussed in issue [#62](https://github.com/cstate/cstate/issues/62), email templates cannot be overriden by default. However, if in the Netlify Identity UI, you set the email templates to point to `netlify/confirmation.html`, `netlify/recovery.html`, `netlify/change.html`, and `netlify/invite.html`, all new users will receive the correct link every time, with JavaScript enabled or disabled. But Netlify CMS only works with JavaScript, so. Just a footnote.
+
+##### Notes
+
+1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious downside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
+2. It’s also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
+
  
 
 ## Setting up monitoring
@@ -205,6 +213,11 @@ Hello, this is an informational post that everyone can see at the top.
 **How can I see what version of cState I have?**  
 
 Starting with v3, the version is displayed in the web developer tools, specifically the console (if you have JavaScript on). You can see that by pressing F12, or Ctrl+Shift+I, or right clicking and clicking Inspect Element. For those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag. Ctrl+F "generator" or "cState" and you should find the version there. In addition, with v4 you can also see the version from the [API index](https://github.com/cstate/cstate/wiki/API) which is easy to access with a link from anywhere,  even mobile.
+
+
+### v5 to v6
+
+[See here](https://github.com/cstate/cstate/pull/332)
 
 ### v4 to v5
 
