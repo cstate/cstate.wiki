@@ -129,19 +129,56 @@ With tools that provide a CMS-like UI, creating issues can be less of a pain.
 1. The default version of Identity supports 5 invite only admins. This might not be enough — you can choose to allow anyone to sign up and restrict people by roles. So, if you want 10 admins, you can choose to setup an **Admin** role and give it out that way. The obvious downside of this is that anyone can sign up by going to `/admin`, albeit without any permissions. You may also consider paying to Netlify for Identity’s services to up your member quota.
 2. It’s also worth mentioning that Netlify Identity, at the time of writing, supports single sign on for quick logins with services like GitLab, GitHub, BitBucket, and even Google. SSO is typically easier to set up than an email and password.
 
+## Creating incidents (method 3)
+
+ `cstate-cli` is here to make managing your cState status page a breeze! 🚀
+
+With cState v6, `cstate-cli`, a command-line tool designed to simplify creating and managing content for your **cState** status pages, is now also live.
+
+**What it does:**
+
+*   ⚡️ **`cstate create`:**  Interactively create new incident or informational posts.
+*   📝 **`cstate draft`:** Quickly draft posts from templates (Incident Post, Maintenance, Experiment, Postmortem).
+*   💻 **`cstate dev`:**  Run a local Hugo development server.
+*   🔨 **`cstate serve` & `cstate build`:** Handy aliases for Hugo's `serve` and `build` commands.
+
+**Why you'll love it:**
+
+*   **Saves time:** Automates tedious tasks.
+*   **Reduces errors:** Ensures consistent formatting.
+*   **Improves workflow:** Streamlines content creation.
+
+**Get started:**
+
+```bash
+# Install globally
+npm install -g cstate-cli
+
+# Or use with npx
+npx cstate-cli <command>
+```
+
+**Example:**
+
+```bash
+cstate draft
+```
+
+This will prompt you to choose a template and guide you through creating a new post.
+
+**Check out the full documentation and usage instructions in the [repo README here](https://github.com/cstate/cstate-cli).**
+ 
+
 ## Setting up monitoring
 
-cState does not have monitoring built-in at this point in time. It is supposed to be a hub for getting up to date information about downtime and analyzing it. You may use a free service such as [Uptime Robot](https://uptimerobot.com) to track uptime and link to their monitoring tools with [custom tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs).
+You can try the [**official cState Monitor Bot**](https://github.com/cstate/monitorbot) to setup automatic incident creation if a monitor returns the wrong value (e.g. if a server goes down, or throws 500 errors instead of 200 OK on a GET request). Check the repository for setup instructions.
 
-**However, [our community has something that might work for you — see this discussion](https://github.com/cstate/cstate/issues/124) and [this one](https://github.com/cstate/cstate/issues/198) for your options.**
+cState does not have monitoring built-in. It can't, cState is built statically first. But starting with v6, an uptime histogram is now shown, showing daily uptime. And this histogram can be edited through the already existing incident/issue system automatically.
+
+You may use a free service such as [Uptime Robot](https://uptimerobot.com) to track uptime separately and link to 3rd party monitoring tools with [custom tabs](https://github.com/mistermantas/cstate/wiki/Customization#tabs).
 
 If you use another monitoring tool that has a small embed, you can also use [custom HTML partials on the systems](https://github.com/mistermantas/cstate/wiki/Customization#systems) to add monitoring right under the title of the component.
 
-[CF Workers has a monitoring site tool you can use for free.](https://github.com/eidam/cf-workers-status-page)
-
-Just keep in mind that on the free plan you have to change the wrangler.toml and CRON to ping the servers, at most, every 2 minutes.
-
-https://github.com/eidam/cf-workers-status-page#workers-kv-free-tier
 
 ## Announcing maintenance. Informational posts (pinned or not) [v5.2+]
 
