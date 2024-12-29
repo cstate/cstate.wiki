@@ -6,12 +6,23 @@
 * [cState HTML Embed](https://github.com/cstate/html-embed)
 * [cState CLI](https://github.com/cstate/cstate-cli)
 * [cState Monitor Bot](https://github.com/cstate/monitorbot)
+* [Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)
+* [External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)
+
 
 Please note the Monitor Bot and CLI tools work best with cState version 6 and up.
 
 ### Usage
 
 **[Install & upgrade](https://github.com/mistermantas/cstate/wiki/Usage#install–upgrade)**
+
+**[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
+
+* [Migrating from **v5 to v6**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
+* [Migrating from **v4 to v5**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
+* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
+* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
+
 
 [Docker *(v5)*](https://github.com/cstate/cstate/wiki/Docker)
 
@@ -28,25 +39,13 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 
 **[Create incidents automatically – Setting up monitoring](https://github.com/cstate/cstate/wiki/Usage#setting-up-monitoring)**
 
-**[Documenting dev experiments](https://github.com/cstate/cstate/issues/189)**
+[**Experiments** *(v6+)*](https://github.com/cstate/cstate/wiki/Experiments)
 
 **[Announcing maintenance. Informational posts (pinned or not) *[v5.2+]*](https://github.com/cstate/cstate/wiki/Usage#announcing-maintenance-informational-posts-pinned-or-not-v52)**
 
-Integrations:
-
-**[Badges Integration *(v4.1)*](https://github.com/cstate/cstate/wiki/Badges)**
-
-**[External Alerts Integration *(v5)*](https://github.com/cstate/cstate/wiki/External-Alerts)**
-
-**[API *(v5)*](https://github.com/cstate/cstate/wiki/API)**  
+**[API *(v5)*](https://github.com/cstate/cstate/wiki/API)** 
+ 
 [API *(v4)*](https://github.com/cstate/cstate/wiki/API-v4)
-
-**[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
-
-* [Migrating from **v4 to v5**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
-* [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
-* [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
-
 
 
 ### Customization
@@ -61,6 +60,7 @@ Integrations:
 * [Google Analytics](https://github.com/mistermantas/cstate/wiki/Customization#google-analytics)
 * [Disable complex calculations **(v4.1)**](https://github.com/cstate/cstate/wiki/Customization#disable-complex-calculations-v41)
 * [Hiding incident history **(v4.2)**](https://github.com/cstate/cstate/wiki/Customization#hiding-incident-history-v42)
+* [Uptime histogram **(v6)**](https://github.com/cstate/cstate/wiki/Customization#uptime-histogram-v6)
 
 **[Time](https://github.com/cstate/cstate/wiki/Customization#time)**
 
