@@ -143,6 +143,37 @@ In your website `config.yml` file, change the `disableIncidentHistory` boolean (
 ```
 
 
+
+
+### Uptime histogram **(v6)**
+
+In your website `config.yml` file, change the `enableUptimeHistogram` boolean (use `true` or `false`).
+
+```yaml
+  # Want to enable the uptime histogram?
+  # Set this to `false` for any system you want to disable.
+  #
+  # Default: `true`
+  # BOOLEAN; `true`, `false`
+  enableUptimeHistogram: true
+```
+
+You can also enable the histogram for only a few systems only.
+
+```yaml
+  systems:
+    - name: Gateway
+      category: North Coast
+    - name: Backup Gateway
+      description: This is a description for a system with no recorded downtime.
+      category: North Coast
+    - name: Website
+      description: The web frontend for the application.
+      category: Uncategorized
+      histogram: false # explicitly disable histogram for this system
+      link: https://example.com/
+```
+
 ### Auto-refresh *(discontinued)*
 
 Introduced in `v2-rc1`, you can choose to enable auto page reloading. This does nothing but refresh the page; it does not send alerts! However, it may still be useful and cause users to refresh less.
@@ -302,6 +333,7 @@ Each component has 3 possible values (or 4, starting with version 4), all are ca
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     link: https://example.com/
     partial: custom/metrics
+    histogram: true
 ```
 
 `name`. This is the name of the component. *(required)*  
@@ -310,8 +342,9 @@ Each component has 3 possible values (or 4, starting with version 4), all are ca
 `partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
 `link`: Added in v5.3. If present, this will display a clickable button leading to the specified url. In case the component has/is a frontend and you wish to link to it.  
 `displayName`. Added in v4.1, if you have components with similar names under multiple categories, you may wish to display _API_ for two separate categories instead of _API A_ and _API B_. This is purely cosmetic — it changes the name of the system on the home page. [Learn more](https://github.com/cstate/cstate/issues/98)
+`histogram`. Added in v6. If you want to disable a histogram for one specific system, or a few sysems, set this boolean to false. If the histogram is disabled globally, setting this to true will do nothing. This is an optional change. The default is `true`.
 
-Here is what the final result should look like on pages on or after v4:
+Here is what the final result should look like on updated sites:
 
 ```yml
 # These are your systems. Change them to
@@ -325,6 +358,7 @@ systems:
   - name: API
     description: The guts of the application.
     category: Uncategorized
+    histogram: false
   - name: Media Proxy
     description: This is the service responsible for serving images, audio, and video. It is reliant on Fastly.
     partial: custom/metrics
