@@ -338,7 +338,7 @@ Each component has 3 possible values (or 4, starting with version 4), all are ca
 
 `name`. This is the name of the component. *(required)*  
 `category`. This is what category the component belongs to. You only need to define the name. Again, caps and space sensitive. More information about categories down below. **This is required, starting with version 4.** You can simply add “Uncategorized”, if you so wish.  
-`description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon.  
+`description`. If the name of the component can cause some confusion, or you just want to provide extra information, you can add a description, which will be shown once a user hovers over the question mark icon. **Scroll down to see how you can add a detailed description with `_index.md` (from v6 onwards).**
 `partial`. If you wish to add custom HTML to the component, you can define a partial name & location, which will be used for that component.  
 `link`: Added in v5.3. If present, this will display a clickable button leading to the specified url. In case the component has/is a frontend and you wish to link to it.  
 `displayName`. Added in v4.1, if you have components with similar names under multiple categories, you may wish to display _API_ for two separate categories instead of _API A_ and _API B_. This is purely cosmetic — it changes the name of the system on the home page. [Learn more](https://github.com/cstate/cstate/issues/98)
