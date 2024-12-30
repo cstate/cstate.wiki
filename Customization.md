@@ -382,6 +382,22 @@ systems:
     partial: custom/metrics
 ```
 
+Starting v6, you can also add **detailed descriptions** by creating an `_index.md` file under `/content/affected/<name of your system>`. So, for example, if you create a file like `/content/affected/api/_index.md`, you can [add Markdown content, like on any page](https://github.com/cstate/cstate/blob/v6/exampleSite/content/affected/api/_index.md) and it will show up under once you click and open a systems page.
+
+```
+---
+title: API # make sure to match the name of the system in the config file
+---
+
+On top of defining a description for each system, you can also create a page for each system. This is useful if you want to add more information about the system, such as a link to the documentation, or a list of affected components.
+
+This page is optional, but if you do not create one, the status page will not show the system in the summary.
+
+**IMPORTANT:** If you create a page for a system, you must also create a corresponding entry in the `systems` list in the config file. Otherwise, the status page will not know which system to display.
+
+For example, if you have a system called `API`, you can create a page called `api.md` in the `affected` folder. The content of the page will be shown in the summary.
+```
+
 ## Categories *(v4.0)*
 
 Categories must be defined starting with version 4. Categories are defined much like the systems on your status page itself and can be changed from your site’s `config.yml` file.
