@@ -50,6 +50,66 @@ In your website `config.yml` file, change the `baseURL` string. It should **NOT*
 baseURL: https://cstate.mnts.lt
 ```
 
+
+### Feeds (v6.1)
+
+cState can generate RSS and Atom feeds for incident history.
+
+The main feeds are available at `/index.xml` for RSS and `/index.atom` for Atom. Some list pages can also have their own feeds, such as `/issues/index.xml`, `/issues/index.atom`, and affected system feeds like `/affected/api/index.xml` and `/affected/api/index.atom`.
+
+Your final feed URLs depend on your `baseURL` and Hugo permalink settings. For production, make sure `baseURL` is a full URL, not `/`.
+
+    # What is the hostname or path to the root?
+    # Where is the site hosted?
+    #
+    # Example: https://status.example.com/
+    baseURL: https://status.example.com/
+
+If you maintain a custom config, make sure Atom is enabled alongside RSS.
+
+    outputs:
+      page:
+        - html
+        - json
+      section:
+        - html
+        - json
+        - rss
+        - atom
+      home:
+        - html
+        - json
+        - rss
+        - atom
+        - svg
+      term:
+        - html
+        - json
+        - rss
+        - atom
+        - svg
+
+    mediaTypes:
+      application/atom+xml:
+        suffixes:
+          - atom
+
+    outputFormats:
+      atom:
+        mediaType: application/atom+xml
+        noUgly: true
+      svg:
+        isPlainText: true
+        mediaType: image/svg+xml
+
+RSS feeds use the `.xml` extension. Atom feeds use the `.atom` extension and the `application/atom+xml` media type.
+
+cState also adds feed discovery links to generated HTML pages, so feed readers can find available RSS and Atom feeds automatically.
+
+
+
+
+
 ### Changing site description
 
 You can choose to use a different description for the footer and `meta` tags that search engines and social media crawlers use.
