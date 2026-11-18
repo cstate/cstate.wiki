@@ -215,6 +215,176 @@ Hello, this is an informational post that everyone can see at the top.
 Starting with v3, the version is displayed in the web developer tools, specifically the console (if you have JavaScript on). You can see that by pressing F12, or Ctrl+Shift+I, or right clicking and clicking Inspect Element. For those without access to JavaScript, you can view the source of the homepage — the version should be displayed in the `meta[generator]` head tag. Ctrl+F "generator" or "cState" and you should find the version there. In addition, with v4 you can also see the version from the [API index](https://github.com/cstate/cstate/wiki/API) which is easy to access with a link from anywhere,  even mobile.
 
 
+### v6 to v7
+
+> 🚸 We always recommend **making a backup** first, or at least doing the upgrade on a separate branch so you can preview it before it goes live. Point your AI tool of choice to this page, and it can help you do everything safely.
+
+v7 keeps your content format. Existing incidents, systems, categories, informational posts and pinned posts work without edits. The only required change is a newer Hugo. After that, rename one config key and decide whether you want the new look. Everything else is optional.
+
+#### 1. Use Hugo 0.158.0 or newer
+
+**This is the step most likely to break your build.** v6 needed Hugo 0.80; v7 needs **0.158.0** or later and will refuse to build on anything older.
+
+Update the Hugo version wherever your site is built:
+
+* **Netlify:** in your site's `netlify.toml`, change `HUGO_VERSION = "0.80.0"` (or whatever you have) to `HUGO_VERSION = "0.158.0"`. If you set it in the Netlify dashboard instead, change it there.
+* **Cloudflare Pages, Vercel and others:** change the `HUGO_VERSION` environment variable to `0.158.0`.
+* **GitHub Actions / GitLab CI:** change the Hugo version in your workflow file.
+* **On your computer:** check with `hugo version` and update Hugo if needed.
+
+#### 2. Update the cState theme
+
+Update the `themes/cstate` submodule [like normal](https://github.com/cstate/cstate#updating-).
+
+While v7 is in prerelease it is not on `master` yet. To try it, check out the release tag instead:
+
+```bash
+cd themes/cstate
+git fetch --tags
+git checkout v7-r1
+cd ../..
+```
+
+#### 3. Rename `languageCode` to `locale`
+
+In your `config.yml`, replace:
+
+```yaml
+languageCode: en
+```
+
+with:
+
+```yaml
+locale: en
+```
+
+Use the same value you had before. Your site still builds with `languageCode` for now, but Hugo 0.158 deprecated it and will remove it in a future release.
+
+#### 4. Choose a skin
+
+v7 ships with a redesigned look called `modern`, and **it is the default**. If you don't change anything, your status page switches to it after the upgrade. Your colors, logo, systems and incidents carry over.
+
+If you want to keep the v6 look, add this under `params`:
+
+```yaml
+params:
+  skin: classic
+```
+
+Note that the modern skin no longer loads Google Fonts; it uses the visitor's system fonts.
+
+#### 5. Enable Atom feeds (optional)
+
+v7 can publish Atom feeds next to RSS. Your site builds fine without them. To turn them on, add `atom` to your outputs and define the format:
+
+```yaml
+outputs:
+  page:
+    - html
+    - json
+  section:
+    - html
+    - json
+    - rss
+    - atom
+  home:
+    - html
+    - json
+    - rss
+    - atom
+    - svg
+  term:
+    - html
+    - json
+    - rss
+    - atom
+    - svg
+
+mediaTypes:
+  application/atom+xml:
+    suffixes:
+      - atom
+
+outputFormats:
+  atom:
+    mediaType: application/atom+xml
+    noUgly: true
+  svg:
+    isPlainText: true
+    mediaType: image/svg+xml
+```
+
+Keep any other `outputFormats` you already have (such as `svg` above); just add `atom` beside them. If you add `atom` to `outputs` but forget the `mediaTypes`/`outputFormats` part, Hugo will fail to build.
+
+#### 6. New settings you may want (optional)
+
+All of these have defaults, so you only need them to change the behavior.
+
+```yaml
+params:
+  # Number of entries in the homepage history.
+  # The default went from 5 to 10. Set it to keep your old number.
+  incidentPostsPerPage: 5
+
+  # `combined` mixes incidents and operational records in one list.
+  # `separate` shows incidents first and records below.
+  homepageHistoryMode: combined
+
+  # v7 shows a 60-day uptime percentage beside each component.
+  # It is calculated from your `down` incidents, not from a monitor.
+  # Set to true to hide it.
+  hideComponentUptimePercent: false
+
+  # Extra links in the footer, same format as customTabs.
+  footerLinks:
+    - name: Support
+      link: https://example.com/support
+```
+
+#### 7. Update Decap CMS / Netlify CMS (only if you use `/admin`)
+
+The admin panel lives in your own site's `static/admin/` folder, not in the theme, so updating the theme does not update it. If you want to create the new record types from the CMS:
+
+1. Copy `config.yml`, `index.html` and `record-backend.mjs` from [`exampleSite/static/admin/`](https://github.com/cstate/cstate/tree/v7/exampleSite/static/admin) into your `static/admin/`.
+2. Put back your own settings from the old `config.yml`, such as `backend`, `repo`, `branch` and `media_folder`.
+
+Your existing admin keeps working for incidents if you skip this.
+
+#### 8. Try operational records (optional)
+
+v7 can publish more than incidents: experiments, release notes, changelog entries, roadmap updates, eval reports, agent run reports, decision records and research notes. They live in their own folders (`content/experiments`, `content/release-notes`, `content/changelog`, `content/roadmap`, `content/evals`, `content/agent-runs`, `content/decisions`, `content/research`) and never change your system status. Only incidents in `content/issues` do.
+
+You don't have to use them. If you do, create one with Hugo:
+
+```bash
+hugo new experiments/2026-11-18-new-search.md
+```
+
+To get the combined `/records/` page, create `content/records/_index.md`:
+
+```md
+---
+title: Operational Records
+description: Status-adjacent updates published from Markdown.
+---
+```
+
+The [v7 changelog](https://github.com/cstate/cstate/blob/v7/changelog.md#how-to-use-the-new-features) explains the record fields (`recordKind`, `state`, `severity`, `pin`, `summary`).
+
+#### 9. Companion tools (only if you use them)
+
+* **MonitorBot** now runs in **dry-run mode by default**, so after upgrading it stops writing incidents until you opt in. Set `DEPLOYMENT_METHOD`, configure `LOCAL_CSTATE_PATH` (local/Git) or the `FTP_*` values (FTP), then set `TESTMODE=false`.
+* **HTML embed:** nothing changes for outages and disruptions. If you also want dialogs for healthy operational records, set `cStateShowRecordNotices = true` before loading `dialog.js`.
+* **cState CLI:** update to the v7 version if you want to create the new record types from the command line.
+
+#### 10. Preview and publish
+
+1. Run `hugo serve` and check the homepage, a component page and an incident page. Look at the build output for errors or deprecation warnings.
+2. If everything looks right, push: `git add -A; git commit -m "Update cState to v7"; git push`.
+
+The API version is now `2.1`. Existing JSON fields are kept and new ones are added (`kind`, `statusImpact`, `pin` and record data), so anything reading your `index.json` should keep working.
+
 ### v5 to v6
 
 [See here](https://github.com/cstate/cstate/pull/332)
