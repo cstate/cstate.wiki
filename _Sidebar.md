@@ -14,6 +14,8 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 
 **[Install & upgrade](https://github.com/cstate/cstate/wiki/Usage#install–upgrade)**
 
+**[Considerations if using FTP](https://github.com/cstate/cstate/wiki/FTP)**
+
 **[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
 
 * [Migrating from **v5 to v6**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
