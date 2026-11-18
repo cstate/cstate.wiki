@@ -18,7 +18,8 @@ Please note the Monitor Bot and CLI tools work best with cState version 6 and up
 
 **[Migration guides](https://github.com/cstate/cstate/wiki/Usage#Migration-guides)**  
 
-* [Migrating from **v5 to v6**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
+* [Migrating from **v5 to v6**](https://github.com/cstate/cstate/wiki/Usage#v6-to-v7)
+* [Migrating from **v5 to v6**](https://github.com/cstate/cstate/wiki/Usage#v5-to-v6)
 * [Migrating from **v4 to v5**](https://github.com/cstate/cstate/wiki/Usage#v4-to-v5)
 * [Migrating from **v3 to v4**](https://github.com/cstate/cstate/wiki/Usage#v3-to-v4)
 * [Migrating from **v2 to v3**](https://github.com/cstate/cstate/wiki/Usage#v2-to-v3)
